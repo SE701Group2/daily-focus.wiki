@@ -5,16 +5,16 @@
 ### Enhancement (An issue for a new feature)
 
 **Title**: [A brief description of the issue's goal]  
-_Example_: Create a Google search bar component
+_Example: Create a Google search bar component_
 
 **User Story**: [Describe the user need that is being solved by completing this issue]  
-_Example_: As a user, I want to be able to perform a google search from the home page.
+_Example: As a user, I want to be able to perform a google search from the home page._
 
 **Acceptance Criteria**: [A bullet point list to describe what must be included in this new feature]  
-_Example_:
+_Example:
 * A search bar where a search query can be typed
 * A button that, when clicked, will open a new tab with a google search of the typed query
-* The component is created with Material UI and styled according to our design (see screenshot below)
+* The component is created with Material UI and styled according to our design (see screenshot below)_
 
 **Additional Context**: [Any other useful information. e.g. design screenshots, any work previously done]  
 
