@@ -11,10 +11,10 @@ _Example: Create a Google search bar component_
 _Example: As a user, I want to be able to perform a google search from the home page._
 
 **Acceptance Criteria**: [A bullet point list to describe what must be included in this new feature]  
-_Example:
-* A search bar where a search query can be typed
-* A button that, when clicked, will open a new tab with a google search of the typed query
-* The component is created with Material UI and styled according to our design (see screenshot below)_
+_Example:_
+* _A search bar where a search query can be typed_
+* _A button that, when clicked, will open a new tab with a google search of the typed query_
+* _The component is created with Material UI and styled according to our design (see screenshot below)_
 
 **Additional Context**: [Any other useful information. e.g. design screenshots, any work previously done]  
 
@@ -27,14 +27,14 @@ enchancement, frontend OR backend
 ### Setup (An issue for changes that aid development)
 
 **Title**: [A brief description of the issue's goal]  
-_Example_: Add material UI icons as a dependency
+_Example: Add material UI icons as a dependency_
 
 **User Story**: [Describe the developer need that is being solved by completing this issue]  
-_Example_: As a developer, I want material UI icons to be a dependency so I can use the icons.
+_Example: As a developer, I want material UI icons to be a dependency so I can use the icons._
 
 **Acceptance Criteria**: [A bullet point list to describe what must be done]  
 _Example_:
-* Material UI is added to the package.json
+* _Material UI is added to the package.json_
 
 **Additional Context**: [Any other useful information]  
 
@@ -47,22 +47,22 @@ setup, frontend OR backend
 ### Bug (An issue reporting a bug)
 
 **Title**: [A brief description of the bug]  
-_Example_: App.js styling is displayed incorrectly
+_Example: App.js styling is displayed incorrectly_
 
 **Describe the bug:** [Describe the bug in, if necessary, more detail than the title]  
 
 **Steps to reproduce:** [Bullet point steps for someone to follow to observe the bug]  
 _Example_:
-* open the home page of the app
-* observe that the CSS styling is incorrect
+* _open the home page of the app_
+* _observe that the CSS styling is incorrect_
 
 **Screenshots:** [Screenshots/screen recordings of the bug]  
 
 **Expected behaviour:** [What do you expect to see]  
-_Example_: The page should have a dark blue background. Instead it is white and the text is janky.
+_Example: The page should have a dark blue background. Instead it is white and the text is janky._
 
 **How to fix:** [If you know how to fix it, say so]  
-_Example_: Change the imported CSS file in App.js to be App.css instead of style.css
+_Example: Change the imported CSS file in App.js to be App.css instead of style.css_
 
 **Additional information:** [If applicable]  
 
