@@ -18,7 +18,7 @@ _Example:_
 
 **Additional Context**: [Any other useful information. e.g. design screenshots, any work previously done]  
 
-**Dependencies: [If applicable, links to other issues that this issue is dependent on]  
+**Dependencies:** [If applicable, links to other issues that this issue is dependent on]  
 
 #### Labels
 
