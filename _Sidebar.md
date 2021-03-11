@@ -10,7 +10,7 @@
 - Environment Setup
 - Coding Conventions
 - GitHub Workflow
-  - Issues
+  - [Issues](https://github.com/SE701Group2/daily-focus/wiki/Issues)
   - Forking
   - Pull Requests
 - Code of Conduct
