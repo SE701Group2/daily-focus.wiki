@@ -49,7 +49,7 @@ setup, frontend OR backend
 **Title**: [A brief description of the bug]  
 _Example_: App.js styling is displayed incorrectly
 
-**Describe the bug:** [Describe the bug, in, if necessary, more detail than the title]  
+**Describe the bug:** [Describe the bug in, if necessary, more detail than the title]  
 
 **Steps to reproduce:** [Bullet point steps for someone to follow to observe the bug]  
 _Example_:
