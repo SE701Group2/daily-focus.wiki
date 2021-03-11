@@ -1,7 +1,7 @@
 # Assignment 1 Team - Group 2
 
 All members are listed in alphabetical order.  
-**Bold** indicates the team leader.
+**_Italicsbold_** indicates the team leader.
 
 ## Team Design
 
@@ -14,20 +14,18 @@ All members are listed in alphabetical order.
 
 ## Team Frontend
 
-| Name                  | UPI     | Github Username                                     |
-| --------------------- | ------- | --------------------------------------------------- |
-| Daniel Yeom       | dyeo713 | [danielyeom](https://github.com/danielyeom)               |
-| **Denise Jarry**  | djar428 | [denijar](https://github.com/denijar)             |
-| Gang Gao          | ggao007 | [ggao007](https://github.com/ggao007)       |
-| Jigao Zeng        | jzen557 | [Jigao-Zeng](https://github.com/Jigao-Zeng)             |
-| Kenneth Zhu       | kzhu904 | [kzhu904](https://github.com/kzhu904)             |
-| Michael Pham      | tpha585 | [mikefam](https://github.com/mikefam)             |
-| Sannan Hafeez     | shaf435 | [sannan06](https://github.com/sannan06)             |
-| Tommy Shi         | yshi428 | [tommyshi55](https://github.com/tommyshi55)             |
+| Name                | UPI     | Github Username                                     |
+| ------------------- | ------- | --------------------------------------------------- |
+| Daniel Yeom         | dyeo713 | [danielyeom](https://github.com/danielyeom)         |
+| **_Denise Jarry_**  | djar428 | [denijar](https://github.com/denijar)               |
+| Gang Gao            | ggao007 | [ggao007](https://github.com/ggao007)               |
+| Jigao Zeng          | jzen557 | [Jigao-Zeng](https://github.com/Jigao-Zeng)         |
+| Kenneth Zhu         | kzhu904 | [kzhu904](https://github.com/kzhu904)               |
+| Michael Pham        | tpha585 | [mikefam](https://github.com/mikefam)               |
+| Sannan Hafeez       | shaf435 | [sannan06](https://github.com/sannan06)             |
+| Tommy Shi           | yshi428 | [tommyshi55](https://github.com/tommyshi55)         |
 
 ## Team Backend
-
-Jenna, Joel, Jonathan, Pranavan, Raymond, Rui, Vishnu
 
 | Name                  | UPI     | Github Username                                           |
 | --------------------- | ------- | --------------------------------------------------------- |
