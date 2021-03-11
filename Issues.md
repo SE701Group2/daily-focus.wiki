@@ -38,7 +38,7 @@ _Example_:
 
 **Additional Context**: [Any other useful information]  
 
-**Dependencies: [If applicable, links to other issues that this issue is dependent on]
+**Dependencies:** [If applicable, links to other issues that this issue is dependent on]
 
 #### Labels
 
