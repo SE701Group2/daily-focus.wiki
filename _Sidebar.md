@@ -1,0 +1,41 @@
+### [Home](https://github.com/SE701Group2/daily-focus/wiki)
+
+## Team (Assignment 1)
+
+- Team Details
+- Contributions Log
+
+## Contributing
+
+- Environment Setup
+- Coding Conventions
+- GitHub Workflow
+  - Issues
+  - Forking
+  - Pull Requests
+- Code of Conduct
+
+## Architecture
+
+- Frontend
+- Backend
+- Future Work
+
+## Design
+
+- Design System
+- Hi-Fi Prototypes
+
+## Meeting Minutes
+- Full Team Meetings
+  - 2020-03-05 Full Team Meeting #1
+  - 2020-03-12 Full Team Meeting #2
+- Design Team Meetings
+  - 2021-03-08 Design Meeting #1
+  - 2021-03-09 Design Meeting #2
+- Frontend Team Meetings
+  - 2021-03-07 Frontend Meeting #1
+  - 2021-03-10 Frontend Meeting #2
+- Backend Team Meetings
+  - 2021-03-09 Backend Meeting #1
+  - 2021-03-11 Backend Meeting #2
