@@ -88,5 +88,7 @@ Split into teams:
 
 ## Post-Meeting Action Points
 * Create the repository - Denise (I’m happy to do this)
-**Next full-group meeting **: March 12 11am
-    * Teams should be meeting and coordinating much more regularly
+
+**Next full-group meeting:** March 12 11am
+
+* Teams should be meeting and coordinating much more regularly
