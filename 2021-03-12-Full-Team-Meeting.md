@@ -11,8 +11,9 @@
     * https://github.com/SE701ProjectGroup4/git-brunching
     * Create a set of issues for documentation and allocate to everyone in the team (done by Di Kun)
     * Discuss headings in Wiki
-* Wiki Headings (See Image) ->
-![](https://imgur.com/EvPkOoz) 
+* Wiki Headings (See Image)
+
+![Todo list](https://imgur.com/EvPkOoz)
 
 ## Meeting Minutes
 
