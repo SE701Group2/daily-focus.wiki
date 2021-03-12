@@ -1,1 +1,22 @@
-[Placeholder]
+# Contribution Workflow
+When contributing towards this project, ensure the _Fork and Pull_ model is followed as outlined below.
+
+## Workflow
+### Step 1: Create a Fork
+Fork this repository using the "Fork" button at the top right-hand side of this page to create your own server-side copy.
+
+![](https://i.imgur.com/YcXlwNy.png)
+### Step 2: Clone your Fork
+Clone 
+Run the standard `git clone` command to create a local git repository from the remote fork on GitHub.
+
+**Example**: `git clone https://github.com/[USERNAME]/[FORKED_REPOSITORY].git`
+### Step 3: Create Modifications
+Create a new local feature branch associated to an open issue and make any necessary modifications. Commit these changes and include a brief and descriptive commit message.
+
+**Example**: `git commit -m "[DESCRIPTION]"`
+### Step 4: Push Necessary Changes
+Push these changes to your remote fork on GitHub using the standard `git push` command.
+
+**Example**: `git push origin [FEATURE_BRANCH]`
+### Step 5: Submit a Pull Request
