@@ -12,7 +12,7 @@
     * Create a set of issues for documentation and allocate to everyone in the team (done by Di Kun)
     * Discuss headings in Wiki
 * Wiki Headings (See Image) ->
-![](https://drive.google.com/file/d/1j25TOyK7lH9_SmsQ1rrmQ47p_HAx-BPR/view?usp=sharing) 
+![](https://imgur.com/EvPkOoz) 
 
 ## Meeting Minutes
 
