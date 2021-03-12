@@ -87,6 +87,7 @@ Design System: Hendy & Dikun
 Hi-Fi prototype: All
 
 **Minutes**
+
 FrontEnd: Kenneth
 BackEnd : Pranavan
 
