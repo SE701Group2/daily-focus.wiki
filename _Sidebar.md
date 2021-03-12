@@ -11,7 +11,7 @@
 - Coding Conventions
 - GitHub Workflow
   - [Issues](https://github.com/SE701Group2/daily-focus/wiki/Issues)
-  - Forking
+  - [Forking](https://github.com/SE701Group2/daily-focus/wiki/Forking)
   - Pull Requests
 - Code of Conduct
 
