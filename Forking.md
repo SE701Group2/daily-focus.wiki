@@ -7,7 +7,6 @@ Fork this repository using the "Fork" button at the top right-hand side of this 
 
 ![](https://i.imgur.com/YcXlwNy.png)
 ### Step 2: Clone your Fork
-Clone 
 Run the standard `git clone` command to create a local git repository from the remote fork on GitHub.
 
 **Example**: `git clone https://github.com/[USERNAME]/[FORKED_REPOSITORY].git`
