@@ -1,5 +1,3 @@
-# Frontend Meeting 2021-03-10
-
 **Present:** everyone except
 **Absent:** Gang Gao
 
