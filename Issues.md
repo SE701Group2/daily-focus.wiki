@@ -78,11 +78,11 @@ bug, frontend OR backend
 After creating an issue:  
 Send a message to the #issue-approvals channel in the Discord.  
 Include a link to the issue.  
-Wait for at least 2 thumbs up reacts or comments of approval indicating you should go ahead with the work.  
+Wait for at least 2 thumbs up reacts or comments of approval on your issue indicating you should go ahead with the work.  
 
 ## How to approve
 
 Keep an eye on the #issue-approvals channel in the Discord.  
-Thumbs up react if you think the issue is good.  
-Thumbs down if you disagree with the issue. If you thumbs down, you must leave a comment explaining why.  
+Thumbs up react on the issue if you think the issue is good.  
+Thumbs down react on the issue if you disagree with the issue. If you thumbs down, you must leave a comment explaining why.  
 Ask for questions/clarification if the you think the issue is incomplete.  
