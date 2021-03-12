@@ -68,13 +68,18 @@ eCommerce platform
 Split into teams:
 
 **Design**
+
    * Di Kun, Hendy, Charlie, Steven
 **Front-end**
+
    * Denise, Gang, Kenneth, Michael, Tommy, Jigao, Daniel
 **Back-end**
+
    * Sheldon, Vishnu, Jenna, Joel, Jonathan, Raymond, Rui
 **Test**
+
    * Everyone should ideally test as they develop
+
 * TBD: Sannan, Pranavan
 
 
