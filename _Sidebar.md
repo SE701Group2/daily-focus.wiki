@@ -8,7 +8,7 @@
 ## Contributing
 
 - Environment Setup
-- Coding Conventions
+- [Coding Conventions](https://github.com/SE701Group2/daily-focus/wiki/Coding-Conventions)
 - GitHub Workflow
   - [Issues](https://github.com/SE701Group2/daily-focus/wiki/Issues)
   - [Forking](https://github.com/SE701Group2/daily-focus/wiki/Forking)
