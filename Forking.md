@@ -11,7 +11,7 @@ Run the standard `git clone` command to create a local git repository from the r
 
 **Example**: `git clone https://github.com/[USERNAME]/[FORKED_REPOSITORY].git`
 ### Step 3: Create Modifications
-Create a new local feature branch associated to an open issue and make any necessary modifications. Commit these changes and include a brief and descriptive commit message.
+Create a new local feature branch associated to an open issue and make any necessary modifications. Commit these changes and include a brief and descriptive commit message. If the issue does not exist, create a new issue following [these](https://github.com/SE701Group2/daily-focus) guidelines.
 
 **Example**: `git commit -m "[DESCRIPTION]"`
 ### Step 4: Push Necessary Changes
