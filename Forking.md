@@ -1,4 +1,4 @@
-# Contribution to Daily Focus
+# Contributing to Daily Focus
 When contributing towards this project, ensure the _Fork and Pull_ model is followed as outlined below.
 
 ## Workflow
