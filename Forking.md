@@ -20,3 +20,6 @@ Push these changes to your remote fork on GitHub using the standard `git push` c
 
 **Example**: `git push origin [FEATURE_BRANCH]`
 ### Step 5: Submit a Pull Request
+Submit a Pull Request to merge the new branch (for approval) to the 'official' server-side repository.
+
+![](https://i.imgur.com/4ReaVG3.png)
