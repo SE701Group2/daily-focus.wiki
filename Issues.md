@@ -29,7 +29,7 @@ enchancement, frontend OR backend
 **Title**: [A brief description of the issue's goal]  
 _Example: Add material UI icons as a dependency_
 
-**User Story**: [Describe the developer need that is being solved by completing this issue]  
+**Developer Story**: [Describe the developer need that is being solved by completing this issue]  
 _Example: As a developer, I want material UI icons to be a dependency so I can use the icons._
 
 **Acceptance Criteria**: [A bullet point list to describe what must be done]  
