@@ -45,7 +45,9 @@ _Example_:
 **Title**: [Name of the documentation that needs to be created]
 
 **Team Story**: [Description of the benefit the team wants to get from the document]  
-_Example: As a team, I want a code of conduct document so that I understand the behaviour that is expected by contributors to the codebase._
+_Example: As a team, I want a code of conduct document so that I understand the behaviour that is expected by contributors to the codebase._\
+
+**Acceptance Criteria**: [Outline of necessary contents of the piece of documentation]
 
 **Additional Context**: [Any additional information about the documentation]
 
