@@ -40,9 +40,18 @@ _Example_:
 
 **Dependencies:** [If applicable, links to other issues that this issue is dependent on]
 
+### Documentation
+
+**Title**: [Name of the documentation that needs to be created]
+
+**Team Story**: [Description of the benefit the team wants to get from the document]  
+_Example: As a team, I want a code of conduct document so that I understand the behaviour that is expected by contributors to the codebase._
+
+**Additional Context**: [Any additional information about the documentation]
+
 #### Labels
 
-setup, frontend OR backend
+documentation, frontend OR backend [if applicable]
 
 ### Bug (An issue reporting a bug)
 
