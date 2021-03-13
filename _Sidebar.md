@@ -7,7 +7,7 @@
 
 ## Contributing
 
-- [Environment Setup](https://github.com/SE701Group2/daily-focus/wiki/Frontend-Environment-setup)
+- [Environment Setup](https://github.com/SE701Group2/daily-focus/wiki/Environment-setup)
 - [Coding Conventions](https://github.com/SE701Group2/daily-focus/wiki/Coding-Conventions)
 - GitHub Workflow
   - [Issues](https://github.com/SE701Group2/daily-focus/wiki/Issues)
