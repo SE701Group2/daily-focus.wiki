@@ -96,6 +96,6 @@ Keep an eye on the #issue-approvals channel in the Discord.
 Thumbs up react on the issue if you think the issue is good.  
 Thumbs down react on the issue if you disagree with the issue. If you thumbs down, you must leave a comment explaining why.  
 
-![image showing how to react to an issue](https://imgur.com/a/sJ61KsC.jpg)
+![image showing how to react to an issue](https://imgur.com/GSiK1MF)
 
 Ask for questions/clarification if the you think the issue is incomplete.  
