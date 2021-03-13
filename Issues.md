@@ -24,6 +24,32 @@ _Example:_
 
 enchancement, frontend OR backend
 
+### Bug (An issue reporting a bug)
+
+**Title**: [A brief description of the bug]  
+_Example: App.js styling is displayed incorrectly_
+
+**Describe the bug:** [Describe the bug in, if necessary, more detail than the title]  
+
+**Steps to reproduce:** [Bullet point steps for someone to follow to observe the bug]  
+_Example_:
+* _open the home page of the app_
+* _observe that the CSS styling is incorrect_
+
+**Screenshots:** [Screenshots/screen recordings of the bug]  
+
+**Expected behaviour:** [What do you expect to see]  
+_Example: The page should have a dark blue background. Instead it is white and the text is janky._
+
+**How to fix:** [If you know how to fix it, say so]  
+_Example: Change the imported CSS file in App.js to be App.css instead of style.css_
+
+**Additional information:** [If applicable]  
+
+#### Labels
+
+bug, frontend OR backend
+
 ### Setup (An issue for changes that aid development)
 
 **Title**: [A brief description of the issue's goal]  
@@ -54,33 +80,6 @@ _Example: As a team, I want a code of conduct document so that I understand the 
 #### Labels
 
 documentation, frontend OR backend [if applicable]
-
-### Bug (An issue reporting a bug)
-
-**Title**: [A brief description of the bug]  
-_Example: App.js styling is displayed incorrectly_
-
-**Describe the bug:** [Describe the bug in, if necessary, more detail than the title]  
-
-**Steps to reproduce:** [Bullet point steps for someone to follow to observe the bug]  
-_Example_:
-* _open the home page of the app_
-* _observe that the CSS styling is incorrect_
-
-**Screenshots:** [Screenshots/screen recordings of the bug]  
-
-**Expected behaviour:** [What do you expect to see]  
-_Example: The page should have a dark blue background. Instead it is white and the text is janky._
-
-**How to fix:** [If you know how to fix it, say so]  
-_Example: Change the imported CSS file in App.js to be App.css instead of style.css_
-
-**Additional information:** [If applicable]  
-
-#### Labels
-
-bug, frontend OR backend
-
 
 # Approving Issues
 
