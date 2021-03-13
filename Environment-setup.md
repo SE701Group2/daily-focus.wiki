@@ -1,5 +1,5 @@
 # Frontend
 * Install node.js from [https://nodejs.org/en/](https://nodejs.org/en/).
 * Fork this repository and clone the forked repository to create your local git repository, more details are in the [Forking page](https://github.com/SE701Group2/daily-focus/wiki/Forking).
-* Open the command-line interface and type `cd path_to_client_folder`to go inside the `client` folder (or you can open the command-line interface in the client folder), then run `npm install` to install the dependencies.
+* Open the command-line interface and type `cd path_to_client_folder`to go inside the `client` folder (or you can open the command-line interface in the `client` folder), then run `npm install` to install the dependencies.
 * Run `npm start`, and you should be able to see a new page opening in your browser.
