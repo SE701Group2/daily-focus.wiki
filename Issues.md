@@ -40,7 +40,7 @@ _Example_:
 
 **Dependencies:** [If applicable, links to other issues that this issue is dependent on]
 
-### Documentation
+### Documentation (An issue describing documentation that needs to be created)
 
 **Title**: [Name of the documentation that needs to be created]
 
