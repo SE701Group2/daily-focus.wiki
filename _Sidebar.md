@@ -23,7 +23,7 @@
 
 ## Design
 
-- Design System
+- [Design System](https://github.com/SE701Group2/daily-focus/wiki/Design-System)
 - Hi-Fi Prototypes
 
 ## Meeting Minutes
