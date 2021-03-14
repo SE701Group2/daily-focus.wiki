@@ -7,9 +7,41 @@ Pull requests are a mechanism for a developer to notify team members that they h
 
 But, the pull request is more than just a notification—it’s a dedicated forum for discussing the proposed feature. If there are any problems with the changes, teammates can post feedback in the pull request and even tweak the feature by pushing follow-up commits. All of this activity is tracked directly inside of the pull request.
 
-### Workflow 
+## Workflow 
 
+### Creating pull requests
+There are two methods to create pull requests:
+1. Compare and pull request (Recommended) 
+![Compare and pull request](https://i.ytimg.com/vi/rgbCcBNZcdQ/maxresdefault.jpg)
 
+When pushes are made to a remote forked branch, a notification will appear in the upstream repository - simply click on "Compare & pull request" to create the pull request.
+
+2. Manual entry
+
+![Creating pull request through pull request tab](http://imgur.com/yNjB45v)
+
+Alternatively, you can navigate to the Pull requests tab in the upstream repository and click on "Create pull request" - this will prompt the user to select which branches to compare.
+
+### What to include 
+
+#### Pull request title
+
+#### Description
+Please fill in the template as per follows:
+
+* **Issue:** Describe the issue the pull request is trying to resolve
+* **Solution:** Describe how the issue was solved in the pull request
+* **Risk:** Note down any potential risks involved with the changes made to the repository
+* **Reviewed by:** Filled in by whoever approves the pull request
+
+#### Reviews
+For a pull request to be approved, there must be at least 2 approving requests in order for the pull request to be merged into the main branch. Reviewers can be requests through the right hand panel of the pull request.
+
+#### Labels
+Attach the relevant labels related to the pull request here.
+
+#### Linked Issues
+Every pull request should be linked to an existing issue - if no suitable issue exists, please create an issue first (see here). 
 
 
 # Approving Pull Requests
