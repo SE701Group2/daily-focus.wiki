@@ -101,3 +101,55 @@ return (
 
 ### String
 - All String should be enclosed by double quotes `""`, not single quote
+
+
+
+# Backend Coding Conventions
+
+## Code Quality
+
+### Format
+
+- Line size should not exceed 80 characters.
+- Each functional block should be indented by one tab space or four regular spaces.
+- Refrain from using code with too many nested blocks, limit to a maximum of 4 levels.
+- Make sure to leave each symbol spaced from one another, unless dealing with parentheses, or section commas/semicolons.
+
+**Do:**
+```
+for (let i = 0; i < 100; i++) {
+  if (condition) {
+    // do something...
+  }
+}
+```
+**Don't:**
+```
+for( let i=0;i<100;i++ ){
+  for( let j=0;j<100;j++ ){
+    if(something == somethingElse){
+      if(something == somethingElseMore){
+      if(something == somethingElseMost){
+      // do something...
+      }
+      }
+    }
+  }
+}
+```
+
+### Commenting
+
+- Each functional block should be commented as required, unless trivial.
+- Each function/method should have its purpose described above the function prototype, unless trivial.
+- Do not put comment under the code it describes.
+
+### Naming
+
+- Functions, variables, and prototype names must be meaningful.
+- Stick to "PascalCase" or "camelCase".
+- Usage of acronyms or abbreviations should be commented if not common.
+
+## File Structure
+
+- Use same file structure as frontend.
