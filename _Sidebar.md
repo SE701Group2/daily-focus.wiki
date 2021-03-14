@@ -17,7 +17,7 @@
 
 ## Architecture
 
-- Frontend
+- [Frontend](https://github.com/SE701Group2/daily-focus/wiki/Front-End)
 - Backend
 - Future Work
 
