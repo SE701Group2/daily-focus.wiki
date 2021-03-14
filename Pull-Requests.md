@@ -5,7 +5,7 @@ Pull requests are a feature that makes it easier for developers to collaborate. 
 
 Pull requests are a mechanism for a developer to notify team members that they have completed a feature. Once their feature branch is ready, the developer files a pull request via their Bitbucket account. This lets everybody involved know that they need to review the code and merge it into the master branch.
 
-But, the pull request is more than just a notification—it’s a dedicated forum for discussing the proposed feature. If there are any problems with the changes, teammates can post feedback in the pull request and even tweak the feature by pushing follow-up commits. All of this activity is tracked directly inside of the pull request.
+But, the pull request is more than just a notification — it’s a dedicated forum for discussing the proposed feature. If there are any problems with the changes, teammates can post feedback in the pull request and even tweak the feature by pushing follow-up commits. All of this activity is tracked directly inside of the pull request.
 
 ## Workflow 
 
@@ -20,7 +20,7 @@ When pushes are made to a remote forked branch, a notification will appear in th
 
 ![Creating pull request through pull request tab](https://i.imgur.com/yNjB45v.png)
 
-Alternatively, you can navigate to the Pull requests tab in the upstream repository and click on "Create pull request" - this will prompt the user to select which branches to compare.
+Alternatively, you can navigate to the "Pull requests" tab in the upstream repository and click on "Create pull request" - this will prompt the user to select which branches to compare.
 
 ### What to include 
 
