@@ -13,7 +13,7 @@
   - [Issues](https://github.com/SE701Group2/daily-focus/wiki/Issues)
   - [Forking](https://github.com/SE701Group2/daily-focus/wiki/Forking)
   - [Pull Requests](https://github.com/SE701Group2/daily-focus/wiki/Pull-Requests)
-- Code of Conduct
+- [Code of Conduct](https://github.com/SE701Group2/daily-focus/wiki/Code-of-Conduct)
 
 ## Architecture
 
