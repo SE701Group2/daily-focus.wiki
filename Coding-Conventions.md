@@ -147,8 +147,13 @@ for( let i=0;i<100;i++ ){
 ### Naming
 
 - Functions, variables, and prototype names must be meaningful.
-- Stick to "PascalCase" or "camelCase".
+- Stick to "PascalCase" for classes, and "camelCase" for variables, functions, and properties.
 - Usage of acronyms or abbreviations should be commented if not common.
+
+### General
+
+- Prioritise "const" and "let" over "var" wherever possible.
+- Keep object keys in the same line.
 
 ## File Structure
 
