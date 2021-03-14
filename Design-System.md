@@ -13,3 +13,7 @@ List out our colour palette - hash codes and when to use colours in what places 
 # Typography
 
 List out our standard typefaces, font sizes, etc.
+
+# Components
+
+## Buttons
