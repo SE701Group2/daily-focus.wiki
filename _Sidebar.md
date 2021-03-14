@@ -31,8 +31,8 @@
   - [2020-03-05 Full Team Meeting #1](https://github.com/SE701Group2/daily-focus/wiki/2021-03-05-Full-Team-Meeting)
   - [2020-03-12 Full Team Meeting #2](https://github.com/SE701Group2/daily-focus/wiki/2021-03-12-Full-Team-Meeting)
 - Design Team Meetings
-  - 2021-03-08 Design Meeting #1
-  - 2021-03-09 Design Meeting #2
+  - [2021-03-08 Design Meeting #1](https://github.com/SE701Group2/daily-focus/wiki/2021-03-08-Design-Meeting-%231)
+  - [2021-03-09 Design Meeting #2](https://github.com/SE701Group2/daily-focus/wiki/2021-03-09-Design-Meeting-%232)
 - Frontend Team Meetings
   - [2021-03-07 Frontend Meeting #1](https://github.com/SE701Group2/daily-focus/wiki/2021-03-07-Frontend-Meeting)
   - [2021-03-10 Frontend Meeting #2](https://github.com/SE701Group2/daily-focus/wiki/2021-03-10-Frontend-Meeting)
