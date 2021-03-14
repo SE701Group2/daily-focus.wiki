@@ -18,13 +18,16 @@ When pushes are made to a remote forked branch, a notification will appear in th
 
 2. Manual entry
 
-![Creating pull request through pull request tab](http://imgur.com/yNjB45v)
+![Creating pull request through pull request tab](https://i.imgur.com/yNjB45v.png)
 
 Alternatively, you can navigate to the Pull requests tab in the upstream repository and click on "Create pull request" - this will prompt the user to select which branches to compare.
 
 ### What to include 
 
+![Pull request example](https://i.imgur.com/jo8hUUm.png)
+
 #### Pull request title
+Titles for the pull request should follow the following format: DO LATER
 
 #### Description
 Please fill in the template as per follows:
@@ -44,18 +47,21 @@ Attach the relevant labels related to the pull request here.
 Every pull request should be linked to an existing issue - if no suitable issue exists, please create an issue first (see here). 
 
 
-# Approving Pull Requests
+## Approving Pull Requests
 
-## How to get approval
+### How to get approval
 
 After creating a pull request:  
 Send a message to the #pull-requests channel in the Discord.  
 Include a link to the issue.  
 Wait for at least 2 thumbs up reacts or comments of approval on your issue indicating you should go ahead with the work.  
 
-## How to approve
+### How to approve
 
 Keep an eye on the #pull-requests channel in the Discord.  
 Thumbs up react on the pull request if you think the pull request is good.  
 Thumbs down react on the pull request if you disagree with the pull request. If you thumbs down, you must leave a comment explaining why.  
 Ask for questions/clarification if the you think the issue is incomplete.  
+
+### Merging
+Once the pull request has been approved, please use "Squash and Merge" to merge into the main branch of the repository. By selecting this option, the pull request's commits are squashed into a single commit. Instead of seeing all of a contributor's individual commits from a topic branch, the commits are combined into one commit and merged into the specified branch. 
