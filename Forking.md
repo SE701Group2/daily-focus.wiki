@@ -21,6 +21,6 @@ Push these changes to your remote fork on GitHub using the standard `git push` c
 ### Step 5: Submit a Pull Request
 Submit a Pull Request to merge the new feature branch to the 'official' server-side repository pending on assigned reviewers' approval.
 
-For more details on what to include in a Pull Request, visit this [page](https://github.com/SE701Group2/daily-focus/wiki/Pull-Requests).
+For more details on what to include in a Pull Request, visit [this](https://github.com/SE701Group2/daily-focus/wiki/Pull-Requests) page.
 
 ![](https://i.imgur.com/4ReaVG3.png)
