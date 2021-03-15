@@ -68,7 +68,7 @@ MyComponent.defaultProps = {
 
 ### Naming
 - Use `.js` extension for all React Components
-- Use PascalCase for file name, e.g. `MyComponent.js`
+- Use PascalCase for component name, e.g. `MyComponent`, `ToDoList`, `SearchBar`
 - Use camalCase for their instance, e.g. `const myComponent = <MyComponent />`
 - Always use the component folder name as the component name. Do not directly reference the index file of the component when importing
 
