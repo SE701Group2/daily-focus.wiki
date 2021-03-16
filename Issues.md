@@ -8,7 +8,7 @@ If you want to make a change to the codebase - create an issue! Once you have ap
 2. Click 'Get Started' for the issue template that best represents the change you want to make
 ![issue templates](https://imgur.com/YW7rbRB.jpg)
 
-3. Replace the text in [square brackets] to complete the issue. Ensure that you fill in the options on the right - assign yourself to the issue, add the correct labels, etc.
+3. Give the issue a title. Replace the text in [square brackets] to complete the issue. Ensure that you fill in the options on the right - assign yourself to the issue, add the correct labels, etc.
 ![fill in the content for the issue](https://imgur.com/xtjMONn.jpg)
 
 4. Click 'Submit New Issue' and you are done! Yay! Refer to the following **Approving Issues** section for what to do next.
