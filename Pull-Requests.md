@@ -59,9 +59,9 @@ Wait for at least 2 thumbs up reacts or comments of approval on your issue indic
 ### How to approve
 
 Keep an eye on the #pull-requests channel in the Discord.  
-Thumbs up react on the pull request if you think the pull request is good.  
-Thumbs down react on the pull request if you disagree with the pull request. If you thumbs down, you must leave a comment explaining why.  
-Ask for questions/clarification if the you think the issue is incomplete.  
+Approve the pull request if you think the pull request is good.  
+Request changes on the pull request if you disagree with the pull request. Leave comments explaining why.  
+Comment if you think the pull request is incomplete.  
 
 ### Merging
 Once the pull request has been approved, please use "Squash and Merge" to merge into the main branch of the repository. By selecting this option, the pull request's commits are squashed into a single commit. Instead of seeing all of a contributor's individual commits from a topic branch, the commits are combined into one commit and merged into the specified branch. 
