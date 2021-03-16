@@ -1,6 +1,41 @@
 # Creating Issues
+If you want to make a change to the codebase - create an issue! Once you have approval on the issue, you can go ahead and start coding.
+
+## How to Create
+1. Go to the 'Issues' tab on the main repository, and click 'New Issue'
+![new issue button](https://imgur.com/3dHcHaX.jpg)
+
+2. Click 'Get Started' for the issue template that best represents the change you want to make
+![issue templates](https://imgur.com/YW7rbRB.jpg)
+
+3. Replace the text in [square brackets] to complete the issue. Ensure that you fill in the options on the right - assign yourself to the issue, add the correct labels, etc.
+![fill in the content for the issue](https://imgur.com/xtjMONn.jpg)
+
+4. Click 'Submit New Issue' and you are done! Yay! Refer to the following **Approving Issues** section for what to do next.
+
+# Approving Issues
+
+## How to get approval
+
+After creating an issue:  
+Send a message to the #issue-approvals channel in the Discord.  
+Include a link to the issue.  
+Wait for at least 2 thumbs up reacts 👍 or comments of approval on your issue indicating you should go ahead with the work.  
+
+## How to approve
+
+Keep an eye on the #issue-approvals channel in the Discord.  
+Thumbs up react 👍 on the issue if you think the issue is good.  
+Thumbs down react 👎 on the issue if you disagree with the issue. If you thumbs down, you must leave a comment explaining why.  
+
+*How to react to an issue:*
+![image showing how to react to an issue](https://imgur.com/GSiK1MF.jpg)
+
+Ask for questions/clarification if the you think the issue is incomplete.  
 
 ## What to Include
+
+Issue templates have already been created that provide the necessary issue headings. This section is just for reference.
 
 ### Enhancement (An issue for a new feature)
 
@@ -24,7 +59,7 @@ _Example:_
 
 enchancement, frontend OR backend
 
-### Bug (An issue reporting a bug)
+### Bug (An issue for reporting a bug)
 
 **Title**: [A brief description of the bug]  
 _Example: App.js styling is displayed incorrectly_
@@ -80,23 +115,3 @@ _Example: As a team, I want a code of conduct document so that I understand the 
 #### Labels
 
 documentation, frontend OR backend [if applicable]
-
-# Approving Issues
-
-## How to get approval
-
-After creating an issue:  
-Send a message to the #issue-approvals channel in the Discord.  
-Include a link to the issue.  
-Wait for at least 2 thumbs up reacts 👍 or comments of approval on your issue indicating you should go ahead with the work.  
-
-## How to approve
-
-Keep an eye on the #issue-approvals channel in the Discord.  
-Thumbs up react 👍 on the issue if you think the issue is good.  
-Thumbs down react 👎 on the issue if you disagree with the issue. If you thumbs down, you must leave a comment explaining why.  
-
-*How to react to an issue:*
-![image showing how to react to an issue](https://imgur.com/GSiK1MF.jpg)
-
-Ask for questions/clarification if the you think the issue is incomplete.  
