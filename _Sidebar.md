@@ -18,7 +18,7 @@
 ## Architecture
 
 - [Frontend](https://github.com/SE701Group2/daily-focus/wiki/Front-End)
-- Backend
+- [Backend](https://github.com/SE701Group2/daily-focus/wiki/Back-End)
 - Future Work
 
 ## Design
