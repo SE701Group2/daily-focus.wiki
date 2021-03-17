@@ -1,10 +1,18 @@
 # High-level architecture:
-Each widget is a component of the web-app, all widgets reside on the home page, etc... 
+FOCUS is a React application.
+
+## Structure
+![FOCUS homepage structure](https://imgur.com/6lLTRJa.jpg)
+
+The homepage is made up of a header and a body.
+The body component holds the widget components.
+The header component holds the logo, the date and time, a search bar, a button to add widgets, and a profile button.
+
 # Expected Deliverables and Tasks
 dunno what goes in here aye
 
 # Actual Integration
-## Core widgets: 
+## Core Widget Components: 
 ### 1. Calendar widget:
 
 The aim of the calendar widget is to allow the user to keep track of the present day, week, month, or year. It allows the user to create, update, and delete events. 
@@ -18,3 +26,7 @@ The widget has two components; the first component is the month view, the second
 ### 2. To-do list:
 
 ### 3.  Weather widget:
+
+## Header Components: 
+
+### 1. Searchbar
