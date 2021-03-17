@@ -44,6 +44,9 @@ Data will be stored in a JSON format:
 	.
 	.
 }
+
+Reading and writing to database
+https://firebase.google.com/docs/database/web/read-and-write
 ```
 
 # Authentication
