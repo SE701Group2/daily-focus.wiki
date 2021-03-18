@@ -11,16 +11,19 @@ Please ensure that your components follow the below file structure:
 MyComponent/
 --- SubComponent/
 --- --- index.js
---- --- style.css
+--- --- style.module.scss
 --- --- test.js
 --- ...
 --- index.js
---- style.css
+--- style.module.scss
 --- test.js
 ```
 
 ## React/JSX Style Convention
 The following convention is partially adopted from the [Airbnb React/JSX Style Guide](https://airbnb.io/javascript/react/)
+
+## CSS Convention
+This project has a preference for styling using module.scss files. Auto-generated .css files from create-react-app have not been adapted. Material UI styles can be inline using the useStyles function.
 
 ### Basic File Rules
 - Please only include one component per file
