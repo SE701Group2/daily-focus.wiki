@@ -61,28 +61,32 @@ API endpoints for signing up using email and password , logging in, and CRUD ope
 
 # Testing 
 ## Unit Testing
-Jest and Supertest will be used for unit testing
+Jest and Supertest will be used for unit testing the API endpoints
+
 See:
 https://www.rithmschool.com/courses/intermediate-node-express/api-tests-with-jest
 https://jestjs.io/docs/25.x/mock-functions
 
 Firebase instances and Firebase real-time database instances will be mocked
 
-an example of a mock is:
+an example of a mocking the firebase instance is:
 ```
 // mockFirebase.js
+
 const mockFirebase = {
   auth: jest.fn(() => (mockAuthObject)),
   initializeApp: jest.fn(({}) => ({})) 
 
 }
 
+module.exports = mockFirebase;
 ```
 
-This will be ejected into your tests:
+To inject this mock when test scripts are ran, see the following example:
 
 ```
 // signup.test.js
+
 jest.mock('firebase', () => {
     const {mockFirebase} = require("../test_utils/mocks/mockFirebase")
     return mockFirebase
@@ -92,6 +96,7 @@ jest.mock('firebase', () => {
 Function calls on this mock object can be tested:
 ```
 //signup.test.js
+
  it("when a valid email and password is given it returns 201 and makes calls to firebase", async () => {
         const response = await request(app).post('/signup')
         .set("Accept", "application/json")
