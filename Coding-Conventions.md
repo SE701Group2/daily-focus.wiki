@@ -22,9 +22,6 @@ MyComponent/
 ## React/JSX Style Convention
 The following convention is partially adopted from the [Airbnb React/JSX Style Guide](https://airbnb.io/javascript/react/)
 
-## CSS Convention
-This project has a preference for styling using module.scss files. Auto-generated .css files from create-react-app have not been adapted. Material UI styles can be inline using the useStyles function.
-
 ### Basic File Rules
 - Please only include one component per file
 - Always use JSX syntax
@@ -76,7 +73,7 @@ MyComponent.defaultProps = {
 - Always use the component folder name as the component name. Do not directly reference the index file of the component when importing
 
 `import MyComponent from "./MyComponent"`
-- All prop names should also use camalCase, avoid using a prop name that is the same as one of the DOM attributes.
+- All prop names should also use camelCase, avoid using a prop name that is the same as one of the DOM attributes.
 
 ### Parentheses
 - Wrap JSX tags in parentheses when they span more than one line
@@ -105,7 +102,8 @@ return (
 ### String
 - All String should be enclosed by double quotes `""`, not single quote
 
-
+## CSS Convention
+This project has a preference for styling using module.scss files. Auto-generated .css files from create-react-app have not been adapted. Material UI styles can be inline using the useStyles function
 
 # Backend Coding Conventions
 
