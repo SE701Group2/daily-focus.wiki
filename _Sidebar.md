@@ -23,6 +23,9 @@
 - [Backend](https://github.com/SE701Group2/daily-focus/wiki/Back-End)
 - Future Work
 
+## Architecture
+- [Frontend](https://github.com/SE701Group2/daily-focus/wiki/Front-End-Testing)
+
 ## Design
 
 - [Design System](https://github.com/SE701Group2/daily-focus/wiki/Design-System)
