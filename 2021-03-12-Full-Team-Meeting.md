@@ -13,47 +13,47 @@
     * Discuss headings in Wiki
 * Wiki Headings (See Image)
 
-![Todo list](https://imgur.com/EvPkOoz)
+![Todo list](https://i.imgur.com/EvPkOoz.png)
 
 ## Meeting Minutes
 
 **DESIGN**
 
-In summary, go over the design of the website in the Figma.com -->See that 
-App called Focus
-When log in...there is no widget initially 
+In summary, go over the design of the website in the Figma.com -->See that  
+App called Focus  
+When log in...there is no widget initially  
 Profile: Change password, etc…
 
 **FRONT END**
 
-Set up React App
-Allocate people to work on each widgets. 
-Start with home page, implementing on and off widgets, working with back-end of it. 
-Single widget will have react component. 
-Create API, passed the parameters from the front end. 
+Set up React App  
+Allocate people to work on each widget.  
+Start with home page, implementing on and off widgets, working with back-end of it.  
+Single widget will have react component.  
+Create API, passed the parameters from the front end.  
 
 
-Game part: You will need to talk to Backend to make the game .Backend will get back us after they have their discussion on their progress. 
+Game part: You will need to talk to Backend to make the game. Backend will get back to us after they have their discussion on their progress. 
 
 
 Integration: Google Authentication- no need to have Google account, just need username and password. 
 
 **BACKEND**
 
-If we want to import Google calendar→ not too sure how to get client id to share calendar. Michael and Daniel decided to go with making non-google calendar. 
+If we want to import Google calendar→ not too sure how to get client id to share calendar. Michael and Daniel decided to go with making non-google calendar.  
 Security: Not really important→ refer to objective of project. We can discuss that later if we have time. 
 
 
 Point of project: How do we manage ourselves in large group
 
-In terms of scope: Contributing guidelines→ how to file bug report, how to file issue requisition, how to run test, how to raise PR etc…. Lots of documentation to do to ensure people can follow. 
-Everyone thing we do, attached to issue. Can’t make pull request with out an issue.
-New issues→ Apporval process. It needs to be approval before issue can begin. → needs a thumb up like approval. → refer to assignment brief. 
+In terms of scope: Contributing guidelines→ how to file bug report, how to file issue requisition, how to run test, how to raise PR etc…. Lots of documentation to do to ensure people can follow.  
+Everyone thing we do, attached to issue. Can’t make pull request with out an issue.  
+New issues→ Apporval process. It needs to be approval before issue can begin. → needs a thumb up like approval. → refer to assignment brief.  
 Wiki- lots of details about architectures, what widget stuff, team meeting. See the website that Di Kun put in the chat. ……
 
 
 
-**Action for now:** Stop coding, set up documentations,guidelines, wiki, PR template, code of conduct, issue template and issue approval process. 
+**Action for now:** Stop coding, set up documentation, guidelines, wiki, PR template, code of conduct, issue template and issue approval process. 
 
 
 ## Roles to sort out all documentation: 
@@ -76,12 +76,12 @@ Jonathan
 Steven
 
 **Code of Conduct**
-Dikun
+Di Kun
 
 **Architecture**
 Front: each component creator
 Back: Jenna
-Future work:TBD
+Future work: TBD
 
 **Design**
 Design System: Hendy & Dikun
@@ -89,11 +89,11 @@ Hi-Fi prototype: All
 
 **Minutes**
 
-FrontEnd: Kenneth
-BackEnd : Pranavan
+Frontend: Kenneth  
+Backend: Pranavan
 
 **Example test case (and test naming conventions) for front end team:** Denise. 
 
-**Deadline for  all documentation**- By this upcoming  Monday: Our next meeting. 
+**Deadline for all documentation**- By this upcoming  Monday: Our next meeting. 
 
 ### **Next Meeting:** 1-2pm Monday in person ( at the lecture theatre) 

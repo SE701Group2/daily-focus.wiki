@@ -13,13 +13,19 @@
   - [Issues](https://github.com/SE701Group2/daily-focus/wiki/Issues)
   - [Forking](https://github.com/SE701Group2/daily-focus/wiki/Forking)
   - [Pull Requests](https://github.com/SE701Group2/daily-focus/wiki/Pull-Requests)
-- Code of Conduct
+  - [Labels](https://github.com/SE701Group2/daily-focus/wiki/Labels)
+
+- [Code of Conduct](https://github.com/SE701Group2/daily-focus/wiki/Code-of-Conduct)
 
 ## Architecture
 
-- Frontend
-- Backend
+- [Frontend](https://github.com/SE701Group2/daily-focus/wiki/Front-End)
+- [Backend](https://github.com/SE701Group2/daily-focus/wiki/Back-End)
 - Future Work
+
+## Testing
+- [Frontend Testing](https://github.com/SE701Group2/daily-focus/wiki/Front-End-Testing)
+Backend Testing
 
 ## Design
 
@@ -30,12 +36,14 @@
 - Full Team Meetings
   - [2020-03-05 Full Team Meeting #1](https://github.com/SE701Group2/daily-focus/wiki/2021-03-05-Full-Team-Meeting)
   - [2020-03-12 Full Team Meeting #2](https://github.com/SE701Group2/daily-focus/wiki/2021-03-12-Full-Team-Meeting)
+  - [2020-03-18 Full Team Meeting #3](https://github.com/SE701Group2/daily-focus/wiki/2021-03-18-Full-Team-Meeting)
 - Design Team Meetings
-  - 2021-03-08 Design Meeting #1
-  - 2021-03-09 Design Meeting #2
+  - [2021-03-08 Design Meeting #1](https://github.com/SE701Group2/daily-focus/wiki/2021-03-08-Design-Meeting-%231)
+  - [2021-03-09 Design Meeting #2](https://github.com/SE701Group2/daily-focus/wiki/2021-03-09-Design-Meeting-%232)
 - Frontend Team Meetings
   - [2021-03-07 Frontend Meeting #1](https://github.com/SE701Group2/daily-focus/wiki/2021-03-07-Frontend-Meeting)
   - [2021-03-10 Frontend Meeting #2](https://github.com/SE701Group2/daily-focus/wiki/2021-03-10-Frontend-Meeting)
 - Backend Team Meetings
   - [2021-03-09 Backend Meeting #1](https://github.com/SE701Group2/daily-focus/wiki/2021-03-09-Backend-Meeting)
   - [2021-03-11 Backend Meeting #2](https://github.com/SE701Group2/daily-focus/wiki/2021-03-11-Backend-Meeting)
+  - [2021-03-17 Backend Meeting #3](https://github.com/SE701Group2/daily-focus/wiki/2021-03-17-Backend-Meeting)

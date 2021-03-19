@@ -11,11 +11,11 @@ Please ensure that your components follow the below file structure:
 MyComponent/
 --- SubComponent/
 --- --- index.js
---- --- style.css
+--- --- style.module.scss
 --- --- test.js
 --- ...
 --- index.js
---- style.css
+--- style.module.scss
 --- test.js
 ```
 
@@ -68,12 +68,12 @@ MyComponent.defaultProps = {
 
 ### Naming
 - Use `.js` extension for all React Components
-- Use PascalCase for file name, e.g. `MyComponent.js`
+- Use PascalCase for component name, e.g. `MyComponent`, `ToDoList`, `SearchBar`
 - Use camalCase for their instance, e.g. `const myComponent = <MyComponent />`
 - Always use the component folder name as the component name. Do not directly reference the index file of the component when importing
 
 `import MyComponent from "./MyComponent"`
-- All prop names should also use camalCase, avoid using a prop name that is the same as one of the DOM attributes.
+- All prop names should also use camelCase, avoid using a prop name that is the same as one of the DOM attributes.
 
 ### Parentheses
 - Wrap JSX tags in parentheses when they span more than one line
@@ -101,3 +101,61 @@ return (
 
 ### String
 - All String should be enclosed by double quotes `""`, not single quote
+
+## CSS Convention
+This project has a preference for styling using module.scss files. Auto-generated .css files from create-react-app have not been adapted. Material UI styles can be inline using the useStyles function
+
+# Backend Coding Conventions
+
+## Code Quality
+
+### Format
+
+- Line size should not exceed 80 characters.
+- Each functional block should be indented by one tab space or four regular spaces.
+- Refrain from using code with too many nested blocks, limit to a maximum of 4 levels.
+- Make sure to leave each symbol spaced from one another, unless dealing with parentheses, or section commas/semicolons.
+
+**Do:**
+```
+for (let i = 0; i < 100; i++) {
+  if (condition) {
+    // do something...
+  }
+}
+```
+**Don't:**
+```
+for( let i=0;i<100;i++ ){
+  for( let j=0;j<100;j++ ){
+    if(something == somethingElse){
+      if(something == somethingElseMore){
+      if(something == somethingElseMost){
+      // do something...
+      }
+      }
+    }
+  }
+}
+```
+
+### Commenting
+
+- Each functional block should be commented as required, unless trivial.
+- Each function/method should have its purpose described above the function prototype, unless trivial.
+- Do not put comment under the code it describes.
+
+### Naming
+
+- Functions, variables, and prototype names must be meaningful.
+- Stick to "PascalCase" for classes, and "camelCase" for variables, functions, and properties.
+- Usage of acronyms or abbreviations should be commented if not common.
+
+### General
+
+- Prioritise "const" and "let" over "var" wherever possible.
+- Keep object keys in the same line.
+
+## File Structure
+
+- Use same file structure as frontend.
