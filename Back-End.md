@@ -52,9 +52,30 @@ Reading and writing to database
 https://firebase.google.com/docs/database/web/read-and-write
 
 # Authentication
-Authentication will be done by Google Firebase which will identify the user.
+Authentication will be done by Google Firebase which will identify the user based on a token.
 
 https://firebase.google.com/docs/auth
 
-# Expected Deliverables and Tasks
-API endpoints for signing up using email and password , logging in, and CRUD operations for To-do list tasks.
+# API endpoints
+## Signing up an user
+* Method: POST
+* URI: /signup
+* Request payload: user representation
+  
+> ```
+>  {
+>    email:
+>    password:
+>  }
+>  ```
+* Response payload: bearer token for the user
+> ```
+> {
+>    token : xxxx
+> }
+>  
+> ```
+* Response code: 
+ > * 201 if user is able to be created successfully
+ > * 400 if email or password (must be at least 6 characters) is not in valid form or if a user with this email address already exists.
+
