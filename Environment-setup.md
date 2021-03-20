@@ -17,6 +17,7 @@
 
 - Install Firebase by running `npm install -g firebase-tools`.
 - Login to Firebase with `firebase login`.
+You will need to login using the google account associated with dailyfocus19@gmail.com
 
 ### Jest
 
