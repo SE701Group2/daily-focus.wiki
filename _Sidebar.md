@@ -25,7 +25,7 @@
 
 ## Testing
 - [Frontend Testing](https://github.com/SE701Group2/daily-focus/wiki/Front-End-Testing)
-- [Backend Testing] (https://github.com/SE701Group2/daily-focus/wiki/Back-End-Testing)
+- [Backend Testing](https://github.com/SE701Group2/daily-focus/wiki/Back-End-Testing)
 
 ## Design
 
