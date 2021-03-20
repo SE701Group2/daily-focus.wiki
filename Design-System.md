@@ -4,11 +4,22 @@ The implementation of this system is accomplished using the [Material-UI](https:
 
 # Logo
 
-Talk about logo usage - when to use different colour variants, how much space/margin to leave around the logo, etc.
+Focus logo - [Download from Google Drive](https://drive.google.com/file/d/1hNXG-RkH0F0KWzctrp1obEo-9ar0oZ2g/view?usp=sharing)
+Should only be seen once on each page. Should be given sufficient padding as to avoid overcrowding. Colour should either be `#30A0F5` on a light background, or white on a blue background.
+
+Focus Icon - [Download from Google Drive](https://drive.google.com/file/d/1pTqWniwAX0xqhajM1X_yB7-_fk_lUCe2/view?usp=sharing)
+To be used as the page icon. and should be `#30A0F5`.
 
 # Colours
 
-List out our colour palette - hash codes and when to use colours in what places in the UI.
+```
+#30A0F5 - To be used as an accent colour on widgets and primary buttons.
+#606BEA to #16D1FA - Secondary Blue colour for gradients. Only used on the landing page.
+#000000 - Text headers and important text. Also used as the global drop shadow colour.
+#7D7D7D - Deactivated/sub-text color for buttons, and widgets.
+#E04F5F - Warning/Cancel colour used sparingly throughout some of the widgets.
+#F0F2F5 - Background colour for the widget dashboard.
+```
 
 # Typography
 
