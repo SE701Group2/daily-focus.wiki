@@ -52,9 +52,27 @@ Reading and writing to database
 https://firebase.google.com/docs/database/web/read-and-write
 
 # Authentication
-Authentication will be done by Google Firebase which will identify the user based on a token.
+# Authentication
+Authentication will be done by Google Firebase using email and password.
+Once a user logins or signups using their email and password, Firebase authentication will create a token.
 
-https://firebase.google.com/docs/auth
+For more information:
+https://firebase.google.com/docs/auth/web/password-auth
+
+
+Firebase authentication will identify the user based on this token and will return the user id.
+This works as follows:
+
+```
+ admin
+            .auth()
+            .verifyIdToken(idToken)
+```
+
+Thus, this token should be sent in the HTTP Authorization request header for every API endpoint related to a user.
+
+For more information:
+https://firebase.google.com/docs/auth/admin/verify-id-tokens
 
 # API endpoints
 ## Signing up an user
