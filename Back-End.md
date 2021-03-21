@@ -2,7 +2,7 @@
 A node JS Express server will be used alongside real-time database on Google Firebase.
 
 # Data Model
-Data will be stored in a JSON format:
+Data will be stored in a JSON format in the real-time database:
 
 ```
 {
