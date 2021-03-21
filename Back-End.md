@@ -54,13 +54,29 @@ https://firebase.google.com/docs/database/web/read-and-write
 # Authentication
 # Authentication
 Authentication will be done by Google Firebase using email and password.
-Once a user logins or signups using their email and password, Firebase authentication will create a token.
+Once a signups using their email and password, Firebase authentication will create a user.
+Each user has a generate user id and token.
+
+
+e.g
+```
+   firebase
+        .auth()
+        .createUserWithEmailAndPassword(newUser.email, newUser.password)
+        .then((data) => {
+            userId = data.user.uid;
+            return data.user.getIdToken();
+        })
+```
+
 
 For more information:
 https://firebase.google.com/docs/auth/web/password-auth
 
 
 Firebase authentication will identify the user based on this token and will return the user id.
+
+
 This works as follows:
 
 ```
