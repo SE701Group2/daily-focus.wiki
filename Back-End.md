@@ -153,7 +153,7 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 > ```
 > [
 >     {
->         "date": _[today's date]_,
+>         "date": [today's date],
 >         "description": _____,
 >         "entry_id": _____,
 >         "ticked": true/false,
@@ -164,20 +164,37 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 >     ...
 > ]
 > ```
-> * If timeline=upcoming, return upcoming entries excluding today’s
+> * If timeline=upcoming, return upcoming entries excluding today’s (tasks on the same date are grouped together as shown below)
 > ```
-> [
->     {
->         "date": [after today's date],
->         "description": _____,
->         "entry_id": _____,
->         "ticked": true/false,
->         "time": _____AM/PM,
->         "title": _____
->     }
+> {
+>     "[after today's date]": [
+>         {
+>             "date": [after today's date],
+>             "description": _____,
+>             "entry_id": _____,
+>             "ticked": true/false,
+>             "time": _____AM/PM,
+>             "title": _____
+>         }
+>
+>         ...
+>     ],
+>
+>     "[another after today's date]": [
+>         {
+>             "date": [another after today's date],
+>             "description": _____,
+>             "entry_id": _____,
+>             "ticked": true/false,
+>             "time": _____AM/PM,
+>             "title": _____
+>         }
+>
+>         ...
+>     ],
 >
 >     ...
-> ]
+> }
 > ```
 > * If no query parameters, return all to-do list entries
 > ```
