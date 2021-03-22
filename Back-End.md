@@ -224,5 +224,27 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
  > * 200 if entry update is successful
  > * 401 if the auth token is invalid
 
+## Deleting a to-do list entry
+* Method: DELETE
+* URI: /todo
+* Request payload: entry id of the to-do list entry to be deleted
+  
+> ```
+>  {
+>    “entry_id” : ____
+>  }
+>  ```
+
+* Additional parameters:
+> In the authorization header of the HTTP request, there should be the authentication token 
+
+* Response action: 
+> Delete the specific entry in the database
+
+* Response code: 
+ > * 200 if entry deletion is successful
+ > * 401 if the auth token is invalid
+
+
 
 
