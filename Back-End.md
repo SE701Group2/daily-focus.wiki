@@ -134,4 +134,45 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
  > * 200 if user is able to successfully login
  > * 401 if either email/ password does not match whats stored in firebase
 
+## Getting to-do list entries
+* Method: GET
+* URI: /todo
+* Query parameter: filter for entries
+  
+> * “today”
+> ```.../todo?timeline=today```
+> * “upcoming”
+> ```.../todo?timeline=upcoming```
+
+* Additional parameters
+> In the authorization header of the HTTP request, there should be the authentication token sent as a bearer token
+
+* Response payload: to-do list entries
+
+> * If timeline=today, return all entries due today
+> ```
+> {
+>    ???
+> }
+>  
+> ```
+> * If timeline=upcoming, return upcoming entries excluding today’s
+> ```
+> {
+>    ???
+> }
+>  
+> ```
+> * If no query parameters, return all to-do list entries
+> ```
+> {
+>    ???
+> }
+>  
+> ```
+* Response code: 
+ > * 200 if entries are successfully returned
+ > * 401 if the auth token is invalid
+
+
 
