@@ -151,24 +151,48 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 
 > * If timeline=today, return all entries due today
 > ```
-> {
->    ???
-> }
->  
+> [
+>     {
+>         "date": _[today's date]_,
+>         "description": _____,
+>         "entry_id": _____,
+>         "ticked": true/false,
+>         "time": _____AM/PM,
+>         "title": _____
+>     }
+>
+>     ...
+> ]
 > ```
 > * If timeline=upcoming, return upcoming entries excluding today’s
 > ```
-> {
->    ???
-> }
->  
+> [
+>     {
+>         "date": [after today's date],
+>         "description": _____,
+>         "entry_id": _____,
+>         "ticked": true/false,
+>         "time": _____AM/PM,
+>         "title": _____
+>     }
+>
+>     ...
+> ]
 > ```
 > * If no query parameters, return all to-do list entries
 > ```
-> {
->    ???
-> }
->  
+> [
+>     {
+>         "date": _____,
+>         "description": _____,
+>         "entry_id": _____,
+>         "ticked": true/false,
+>         "time": _____AM/PM,
+>         "title": _____
+>     }
+>
+>     ...
+> ]
 > ```
 * Response code: 
  > * 200 if entries are successfully returned
