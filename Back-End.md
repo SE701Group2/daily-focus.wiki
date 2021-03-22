@@ -198,4 +198,31 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
  > * 200 if entry creation is successful
  > * 401 if the auth token is invalid
 
+## Updating a to-do list entry
+* Method: PUT
+* URI: /todo
+* Request payload: entry id followed by any updated fields (non-updated fields will not be included in request)
+  
+> ```
+>  {
+>    “entry_id” : ____,
+>    “title” : ____,
+>    “date” : ____,
+>    “time” : ____,
+>    “description” : ____,
+>    “ticked” : ____,
+>  }
+>  ```
+
+* Additional parameters:
+> In the authorization header of the HTTP request, there should be the authentication token 
+
+* Response action: 
+> Update the specific entry in the database
+
+* Response code: 
+ > * 200 if entry update is successful
+ > * 401 if the auth token is invalid
+
+
 
