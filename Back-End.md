@@ -144,7 +144,7 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 > * “upcoming”
 > ```.../todo?timeline=upcoming```
 
-* Additional parameters
+* Additional parameters:
 > In the authorization header of the HTTP request, there should be the authentication token sent as a bearer token
 
 * Response payload: to-do list entries
@@ -189,9 +189,10 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 >  ```
 
 * Additional parameters:
-> In the authorization header of the HTTP request, there should be the authentication token 
+> In the authorization header of the HTTP request, there should be the authentication token sent as a bearer token
 
-* Response action: New entry written to the database
+* Response action: 
+> New entry written to the database
 
 * Response code: 
  > * 200 if entry creation is successful
