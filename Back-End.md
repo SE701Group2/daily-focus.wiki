@@ -139,9 +139,9 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 * URI: /todo
 * Query parameter: filter for entries
   
-  * “today”
+> * “today”
 > ```.../todo?timeline=today```
-  * “upcoming”
+> * “upcoming”
 > ```.../todo?timeline=upcoming```
 
 * Additional parameters
@@ -149,21 +149,21 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 
 * Response payload: to-do list entries
 
-  * If timeline=today, return all entries due today
+> * If timeline=today, return all entries due today
 > ```
 > {
 >    ???
 > }
 >  
 > ```
-  * If timeline=upcoming, return upcoming entries excluding today’s
+> * If timeline=upcoming, return upcoming entries excluding today’s
 > ```
 > {
 >    ???
 > }
 >  
 > ```
-  * If no query parameters, return all to-do list entries
+> * If no query parameters, return all to-do list entries
 > ```
 > {
 >    ???
