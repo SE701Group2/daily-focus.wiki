@@ -174,5 +174,27 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
  > * 200 if entries are successfully returned
  > * 401 if the auth token is invalid
 
+## Creating new to-do list entry
+* Method: POST
+* URI: /todo
+* Request payload: new entry fields
+  
+> ```
+>  {
+>    “title” : ____,
+>    “date” : ____,
+>    “time” : ____,
+>    “description” : ____,
+>  }
+>  ```
+
+* Additional parameters:
+> In the authorization header of the HTTP request, there should be the authentication token 
+
+* Response action: New entry written to the database
+
+* Response code: 
+ > * 200 if entry creation is successful
+ > * 401 if the auth token is invalid
 
 
