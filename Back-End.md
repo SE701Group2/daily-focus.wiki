@@ -139,7 +139,7 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 * URI: /todo
 * Query parameter: filter for entries
   
-> * “today”
+  * “today”
 > ```.../todo?timeline=today```
 > * “upcoming”
 > ```.../todo?timeline=upcoming```
