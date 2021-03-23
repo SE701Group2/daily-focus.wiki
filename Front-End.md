@@ -47,11 +47,11 @@ The calendar widget is implemented using the [React-Calendar package](https://ww
 
 The widget has two components; the first component is the month view, the second component is the event list which will appear under the calendar view when a day is selected.
 
-![2](https://i.imgur.com/c0v6c98.png)
+<img src="https://i.imgur.com/c0v6c98.png" width="200">
 
 #### ToDoList:
 
-[https://imgur.com/oglqVZz.jpg](ToDoList Component)
+<img src="https://imgur.com/oglqVZz.jpg" width="200">
 
 #### PlantButton
 
@@ -59,7 +59,7 @@ The widget has two components; the first component is the month view, the second
 
 #### Timer
 
-![Timer Component](https://imgur.com/DfpnDZA.jpg)
+<img src="https://imgur.com/DfpnDZA.jpg" width="100">
 
 #### (WIP) Weather:
 
@@ -68,12 +68,13 @@ The widget has two components; the first component is the month view, the second
 #### DateTime
 The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date month` . The `setTimeout` method is used so that every minute the component will rerender and fetch the new time. DateTime component was created as a React functional component.  
 
-![DateTime component](https://imgur.com/xmNWxx0.jpg)
+<img src="https://imgur.com/xmNWxx0.jpg" width="300">
 
 #### SearchBar
 The `SearchBar` component allows the user to perform a Google search. It is a Material UI InputBase component with an IconButton. On click, a search query will be sent to `www.google.co.nz/search`, which opens in a new tab.  
 
-![SearchBar Component](https://imgur.com/mxnPeBV.jpg)  
+<img src="https://imgur.com/mxnPeBV.jpg" width="300">
 
 #### SelectWidgetsModal
-![SelectWidgetsModal button](https://imgur.com/BfI06PK.jpg) ![SelectWidgetsModal modal](https://imgur.com/jmUnsGC.jpg)
+
+<img src="https://imgur.com/BfI06PK.jpg" width="300"> <img src="https://imgur.com/jmUnsGC.jpg" width="300">
