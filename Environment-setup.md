@@ -14,13 +14,22 @@
 * Open the command-line interface and type `cd path_to_server_folder` to go inside the `server` folder (or you can open the command-line interface in the `server` folder), then run `npm install` to install the dependencies.
 * Run `npm start` to run the server.
 
-### Firebase
+## Firebase
 
 - Install Firebase by running `npm install -g firebase-tools`.
 - Login to Firebase with `firebase login`.
-You will need to login using the google account associated with dailyfocus19@gmail.com
 
-# Jest
+You will need to login with an email that has access to the following firebase console (https://console.firebase.google.com/u/2/project/daily-focus-a7423/overview).
 
-- Install Jest by running `npm install -g jest`.
+## Requesting access to the Firebase console
+To request access to the firebase console you must first create a Github issue, with the label 'firebase-access', using the following template:
+
+> Developer Story  
+> As a developer, I want access to the firebase console ([https://console.firebase.google.com/u/2/project/daily-focus-a7423/overview]), used by the server in order to run and modify the server.
+>
+> Acceptance Criteria   
+> I should be added as a member in https://console.firebase.google.com/u/2/project/daily-focus-a7423/settings/iam
+
+Then assign this issue to yourself and someone who already has access to the firebase console.
+
 
