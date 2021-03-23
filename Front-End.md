@@ -47,7 +47,7 @@ The calendar widget is implemented using the [React-Calendar package](https://ww
 
 The widget has two components; the first component is the month view, the second component is the event list which will appear under the calendar view when a day is selected.
 
-![2](https://imgur.com/a/26E7prn) (to be updated)
+![2](https://i.imgur.com/c0v6c98.png) (to be updated)
 
 #### ToDoList:
 
