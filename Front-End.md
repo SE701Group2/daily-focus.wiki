@@ -1,5 +1,5 @@
 # High-level architecture:
-FOCUS is built with [React](https://reactjs.org/).  
+FOCUS is built with [React](https://reactjs.org/). v16.14.0 is used for compatibility with the Enzyme testing library.
 [Material UI](https://material-ui.com/) and [Font Awesome](https://fontawesome.com/) are used for the application look and feel.
 
 # Styling
