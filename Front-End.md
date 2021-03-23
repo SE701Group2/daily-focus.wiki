@@ -30,3 +30,7 @@ The widget has two components; the first component is the month view, the second
 ## Header Components: 
 
 ### 1. Searchbar
+
+### 2. Date/Time 
+The DateTime component shows the date in the format of "hh:mm AM/PM | day date month" . The setTimeout method is used so that every minute the component will rerender and fetch the new time. DateTime component was created using the function component of React. 
+
