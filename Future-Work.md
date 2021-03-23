@@ -10,9 +10,8 @@ Future work for this project will include as follows:
    * Spotify Control 
 
 
-# Bug Fixes: (someone please list them)
-
-
+# Bug Fixes:
+- See issues with the Bug label
 
 # Unfinished Issues
 - Issue 98: Plant games always opens with first tree image (seed) no matter the player's progress
