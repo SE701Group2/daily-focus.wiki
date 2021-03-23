@@ -25,11 +25,11 @@ You will need to login with an email that has access to the following firebase c
 To request access to the firebase console you must first create a Github issue, with the label 'firebase-access', using the following template:
 
 > Developer Story  
-> As a developer, I want access to the firebase console ([https://console.firebase.google.com/u/2/project/daily-focus-a7423/overview]), used by the server in order to run and modify the server.
+> As a developer, I want access to the firebase console (https://console.firebase.google.com/u/2/project/daily-focus-a7423/overview), used by the server in order to run and modify the server.
 >
 > Acceptance Criteria   
 > I should be added as a member in https://console.firebase.google.com/u/2/project/daily-focus-a7423/settings/iam
 
-Then assign this issue to yourself and someone who already has access to the firebase console.
+Then assign this issue to yourself and a contributor who already has access to the firebase console.
 
 
