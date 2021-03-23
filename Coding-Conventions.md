@@ -161,7 +161,7 @@ for( let i=0;i<100;i++ ){
 ### General
 
 - Prioritise "const" and "let" over "var" wherever possible.
-- Keep object keys in the same line.
+- Keep object-key pairs in the same line.
 
 ## File Structure
 
