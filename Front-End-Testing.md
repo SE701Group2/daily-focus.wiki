@@ -12,9 +12,8 @@ Test files must be named like: `MyComponent.test.js`
 * [react-test-renderer](https://www.npmjs.com/package/react-test-renderer) v^16.14.0
 
 ## Snapshot Testing
-Snapshot testing used for React Components.
-[See here](https://jestjs.io/docs/snapshot-testing) for info on how and why to use snapshot testing.  
-`react-test-renderer` is used. (*Enzyme is not used due to a version incompatibility with Jest causing the generated snapshots to be broken.  [See here.](https://stackoverflow.com/questions/54419342/jest-enzyme-shallowwrapper-is-empty-when-creating-snapshot))  
+Snapshot testing is used for React Components. [See here](https://jestjs.io/docs/snapshot-testing) for info on how and why to use snapshot testing.  
+`react-test-renderer` library is used. (*Note, Enzyme is not used due to a version incompatibility with Jest causing the generated snapshots to be broken. [See here.](https://stackoverflow.com/questions/54419342/jest-enzyme-shallowwrapper-is-empty-when-creating-snapshot)*)  
 For example:  
 
 ```
