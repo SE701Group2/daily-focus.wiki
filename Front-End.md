@@ -51,6 +51,8 @@ The widget has two components; the first component is the month view, the second
 
 #### ToDoList:
 
+#### PlantButton
+
 #### Timer
 
 #### (WIP) Weather:
@@ -58,11 +60,13 @@ The widget has two components; the first component is the month view, the second
 ### Other Components: 
 
 #### DateTime
-![DateTime component](https://imgur.com/xmNWxx0.jpg)  
+The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date month` . The `setTimeout` method is used so that every minute the component will rerender and fetch the new time. DateTime component was created as a React functional component.  
 
-The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date month` . The `setTimeout` method is used so that every minute the component will rerender and fetch the new time. DateTime component was created as a React functional component. 
+![DateTime component](https://imgur.com/xmNWxx0.jpg)
 
 #### SearchBar
+The `SearchBar` component is a Material UI InputBase component with an IconButton. On click, a search query will be sent to `www.google.co.nz/search`, which opens in a new tab.  
+
 ![SearchBar Component](https://imgur.com/mxnPeBV.jpg)  
 
 #### SelectWidgetsModal
