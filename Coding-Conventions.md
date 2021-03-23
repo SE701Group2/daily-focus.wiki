@@ -12,11 +12,11 @@ MyComponent/
 --- SubComponent/
 --- --- index.js
 --- --- style.module.scss
---- --- test.js
+--- --- SubComponent.test.js
 --- ...
 --- index.js
 --- style.module.scss
---- test.js
+--- MyComponent.test.js
 ```
 
 ## React/JSX Style Convention
