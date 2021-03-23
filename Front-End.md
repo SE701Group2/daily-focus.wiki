@@ -8,10 +8,8 @@ The homepage is made up of a header and a body.
 The body component holds the widget components.
 The header component holds the logo, the date and time, a search bar, a button to add widgets, and a profile button.
 
-# Expected Deliverables and Tasks
-dunno what goes in here aye
+# Components Implemented
 
-# Actual Integration
 ## Core Widget Components: 
 ### 1. Calendar widget:
 
