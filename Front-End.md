@@ -55,7 +55,7 @@ The widget has two components; the first component is the month view, the second
 
 #### PlantButton
 
-![PlantButton button](https://imgur.com/cr1yKIo) ![PlantButton Modal](https://imgur.com/JWgAgYa.jpg)
+<img src="https://imgur.com/cr1yKIo.jpg" width="50"> <img src="https://imgur.com/JWgAgYa.jpg" width="50">
 
 #### Timer
 
