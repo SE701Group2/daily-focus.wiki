@@ -2,7 +2,7 @@
 
 ## Commenting
 - Comments are only written when necessary. Please ensure that your comment is meaningful and helping others understand the code/logic that you have written
-- Always put a space after the comment delimiter (//)
+- Always put a space after the comment delimiter (`//`)
 
 ## File Structure
 Please ensure that your components follow the below file structure:
