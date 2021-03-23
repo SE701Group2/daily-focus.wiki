@@ -9,7 +9,7 @@
 |Di Kun Ong| <li>Front end UI design - Figma board setup, landing page, calendar widget, overall consistency adjustments</li><li>Created initial set of GitHub issues for documentation</li><li>Managed GitHub Projects board for overall progress tracking</li><li>Wrote wiki structure and several pages of documentation</li><li>Initial investigations into testing </li><li>Implemented login page including successful end-to-end API call for authentication</li><li>Adjusted styling in the header/body and all components for consistency and demo-readiness</li><li>Prepared and presented in the demonstration</li>
 |Jigao Zeng| <li>Create weather component based on the design and test it.</li> <li> Write front end environment setup Wiki.</li>
 |Pranavan Kailainathan| <li>Created and tested login endpoint</li><li>Set up authentication method of bearer token to validate user and tested such</li><li>Set up firebase project which holds the realtime database</li>
-||
+|Vishnu Koilkandadai| <li> Developed and tested Firebase API endpoint for PUT requests. </li> <li> Documented the coding conventions for the back-end Team. </li>
 ||
 ||
 ||
