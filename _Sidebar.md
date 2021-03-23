@@ -21,7 +21,7 @@
 
 - [Frontend](https://github.com/SE701Group2/daily-focus/wiki/Front-End)
 - [Backend](https://github.com/SE701Group2/daily-focus/wiki/Back-End)
-- Future Work
+- [Future Work](https://github.com/SE701Group2/daily-focus/wiki/Future-Work)
 
 ## Testing
 - [Frontend Testing](https://github.com/SE701Group2/daily-focus/wiki/Front-End-Testing)
