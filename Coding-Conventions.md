@@ -79,7 +79,7 @@ MyComponent.defaultProps = {
 - Use camalCase for their instance, e.g. `const myComponent = <MyComponent />`
 - Always use the component folder name as the component name. Do not directly reference the index file of the component when importing
 
-`import MyComponent from "./MyComponent"`
+`import MyComponent from "./components/MyComponent"`
 - All prop names should also use camelCase, avoid using a prop name that is the same as one of the DOM attributes.
 
 ### Parentheses
