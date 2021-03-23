@@ -51,9 +51,15 @@ The widget has two components; the first component is the month view, the second
 
 #### ToDoList:
 
+[https://imgur.com/oglqVZz.jpg](ToDoList Component)
+
 #### PlantButton
 
+![PlantButton button](https://imgur.com/cr1yKIo) ![PlantButton Modal](https://imgur.com/JWgAgYa.jpg)
+
 #### Timer
+
+![Timer Component](https://imgur.com/DfpnDZA.jpg)
 
 #### (WIP) Weather:
 
