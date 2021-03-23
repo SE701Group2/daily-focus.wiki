@@ -57,10 +57,12 @@ The widget has two components; the first component is the month view, the second
 
 ### Other Components: 
 
-#### SearchBar
-
 #### DateTime
+![DateTime component](https://imgur.com/xmNWxx0.jpg)
 The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date month` . The `setTimeout` method is used so that every minute the component will rerender and fetch the new time. DateTime component was created as a React functional component. 
 
-#### SelectWidgetsModal
+#### SearchBar
+![SearchBar Component](https://imgur.com/mxnPeBV.jpg)
 
+#### SelectWidgetsModal
+![SelectWidgetsModal button](https://imgur.com/BfI06PK.jpg) ![SelectWidgetsModal modal](https://imgur.com/jmUnsGC.jpg)
