@@ -3,13 +3,13 @@ If you want to make a change to the codebase - create an issue! Once you have ap
 
 ## How to Create
 1. Go to the 'Issues' tab on the main repository, and click 'New Issue'
-![new issue button](https://imgur.com/3dHcHaX.jpg)
+<img src="https://imgur.com/3dHcHaX.jpg" width="600">
 
 2. Click 'Get Started' for the issue template that best represents the change you want to make
-![issue templates](https://imgur.com/YW7rbRB.jpg)
+<img src="https://imgur.com/YW7rbRB.jpg" width="600">
 
 3. Give the issue a title. Replace the text in [square brackets] to complete the issue. Ensure that you fill in the options on the right - assign yourself to the issue, add the correct labels, etc.
-![fill in the content for the issue](https://imgur.com/xtjMONn.jpg)
+<img src="https://imgur.com/xtjMONn.jpg" width="600">
 
 4. Click 'Submit New Issue' and you are done! Yay! Refer to the following **Approving Issues** section for what to do next.
 
@@ -28,8 +28,8 @@ Keep an eye on the #issue-approvals channel in the Discord.
 Thumbs up react 👍 on the issue if you think the issue is good.  
 Thumbs down react 👎 on the issue if you disagree with the issue. If you thumbs down, you must leave a comment explaining why.  
 
-*How to react to an issue:*
-![image showing how to react to an issue](https://imgur.com/GSiK1MF.jpg)
+*How to react to an issue:*  
+<img src="https://imgur.com/GSiK1MF.jpg" width="550">
 
 Ask for questions/clarification if the you think the issue is incomplete.  
 
