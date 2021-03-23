@@ -1,17 +1,35 @@
 # High-level architecture:
-FOCUS is a React application.
+FOCUS is built with [React](https://reactjs.org/).  
+[Material UI](https://material-ui.com/) and [Font Awesome](https://fontawesome.com/) are used for the application look and feel.
 
-## Structure
-![FOCUS homepage structure](https://imgur.com/6lLTRJa.jpg)
+# Structure
+## File Structure
+(see [Coding Conventions](https://github.com/SE701Group2/daily-focus/wiki/Coding-Conventions) for more details on how to comply with this file structure)
+```
+App
+components
+images
+pages
+index.js
+```
 
-The homepage is made up of a header and a body.
-The body component holds the widget components.
-The header component holds the logo, the date and time, a search bar, a button to add widgets, and a profile button.
+## App
+The `App` component defines the app routes:
+`/` and `/signup` shows the `LandingPage`  
+`/login` shows the `LoginPage`  
+`/home` shows the `HomePage`
 
-# Components Implemented
+## pages
 
-## Core Widget Components: 
-### 1. Calendar widget:
+`LandingPage` is where the user can signup (*currently not linked to backend so redirects to home page*) or redirect to the login page  
+`LoginPage` is where the user can login with their credentials  
+`HomePage` shows the main application contents  
+
+## components
+
+### Core Widget Components: 
+
+### CalendarWidget:
 
 The aim of the calendar widget is to allow the user to keep track of the present day, week, month, or year. It allows the user to create, update, and delete events. 
 
@@ -21,14 +39,14 @@ The widget has two components; the first component is the month view, the second
 
 ![2](https://user-images.githubusercontent.com/33562132/111063605-83ae2400-8514-11eb-9ea8-328bcc135218.PNG) (to be updated)
 
-### 2. To-do list:
+#### ToDoList:
 
-### 3.  Weather widget:
+#### (WIP) Weather:
 
 ## Header Components: 
 
-### 1. Searchbar
+### SearchBar
 
-### 2. Date/Time 
-The DateTime component shows the date in the format of "hh:mm AM/PM | day date month" . The setTimeout method is used so that every minute the component will rerender and fetch the new time. DateTime component was created using the function component of React. 
+### DateTime
+The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date month` . The `setTimeout` method is used so that every minute the component will rerender and fetch the new time. DateTime component was created as a React functional component. 
 
