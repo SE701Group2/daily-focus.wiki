@@ -12,7 +12,7 @@
 |Vishnu Koilkandadai| <li> Developed and tested the PUT API endpoint for the To-Do list. </li> <li> Documented the coding conventions for the back-end team. </li>
 |Sannan Hafeez| <li> Set up front-end development environment including: Prettier & ESLint configuration, pre-commit hooks for formatting, and adding required libraries. </li> <li> Created application header & inserted search bar into it. </li> <li> Created landing page/signup page. </li>
 |Joel Shin| <li>Created and tested POST endpoint for the To-do List component.</li><li>Wrote backend environment setup for the Wiki.</li>
-||
+|Daniel Yeom| <li>Created a Calendar widget.</li>
 ||
 ||
 ||
