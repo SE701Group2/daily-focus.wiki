@@ -20,7 +20,7 @@
 - Login to Firebase with `firebase login`.
 You will need to login using the google account associated with dailyfocus19@gmail.com
 
-### Jest
+# Jest
 
 - Install Jest by running `npm install -g jest`.
 
