@@ -39,7 +39,7 @@ src
 
 ### Core Widget Components: 
 
-### CalendarWidget:
+#### CalendarWidget:
 
 The aim of the calendar widget is to allow the user to keep track of the present day, week, month, or year. It allows the user to create, update, and delete events. 
 
@@ -59,4 +59,6 @@ The widget has two components; the first component is the month view, the second
 
 #### DateTime
 The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date month` . The `setTimeout` method is used so that every minute the component will rerender and fetch the new time. DateTime component was created as a React functional component. 
+
+#### SelectWidgetsModal
 
