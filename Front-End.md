@@ -26,7 +26,7 @@ src
 
 ## pages
 
-`LandingPage` is where the user can signup (*currently not linked to backend so redirects to home page*) or redirect to the login page  
+`LandingPage` is where the user can signup (*note, not currently linked to backend so redirects to home page*) or redirect to the login page  
 `LoginPage` is where the user can login with their credentials  
 `HomePage` shows the main application contents  
 
