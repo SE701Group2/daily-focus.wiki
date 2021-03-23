@@ -18,7 +18,9 @@ MyComponent/
 --- style.module.scss
 --- MyComponent.test.js
 ```
-Additional util functions should be named with camel case.
+Additional util functions should be named with camel case.  
+
+Components that are pages (such as `HomePage` and `LoginPage`) belong in the `pages` folder and while other components that appear on a page belong in the `components` folder.
 
 ### Example
 
