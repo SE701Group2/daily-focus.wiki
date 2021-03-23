@@ -6,11 +6,12 @@ FOCUS is built with [React](https://reactjs.org/).
 ## File Structure
 (see [Coding Conventions](https://github.com/SE701Group2/daily-focus/wiki/Coding-Conventions) for more details on how to comply with this file structure)
 ```
-App
-components
-images
-pages
-index.js
+src
+--- App
+--- components
+--- images
+--- pages
+---index.js
 ```
 
 ## App
