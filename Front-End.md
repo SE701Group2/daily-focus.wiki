@@ -11,7 +11,7 @@ src
 --- components
 --- images
 --- pages
----index.js
+--- index.js
 ```
 
 ## App
