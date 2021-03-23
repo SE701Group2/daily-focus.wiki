@@ -13,7 +13,7 @@
 |Sannan Hafeez| <li> Set up front-end development environment including: Prettier & ESLint configuration, pre-commit hooks for formatting, and adding required libraries. </li> <li> Created application header & inserted search bar into it. </li> <li> Created landing page/signup page. </li>
 |Joel Shin| <li>Created and tested POST endpoint for the To-do List component.</li><li>Wrote backend environment setup for the Wiki.</li>
 |Daniel Yeom| <li>Developed the functionality of the calendar widget and its sub-components.</li><li>Wrote frontend documentation for the calendar widget.</li>
-||
+|Tommy Shi| <li>Set up the coding convention for the frontend in the wiki</li><li>Implemented the todo list widget of the application</li><li>Work with Raymond to confirm the requirement of the API endpoints for the todo list, including request/response body schema</li>
 ||
 ||
 ||
