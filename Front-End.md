@@ -18,9 +18,9 @@ src
 
 ## App
 `App` component defines the app routes:  
-`/` and `/signup` shows the `LandingPage`  
-`/login` shows the `LoginPage`  
-`/home` shows the `HomePage`
+`/` and `/signup` paths show the `LandingPage`  
+`/login` path shows the `LoginPage`  
+`/home` path shows the `HomePage`
 
 ## pages
 
