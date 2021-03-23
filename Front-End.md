@@ -77,4 +77,4 @@ The `SearchBar` component allows the user to perform a Google search. It is a Ma
 
 #### SelectWidgetsModal
 
-<img src="https://imgur.com/BfI06PK.jpg" width="50"> <img src="https://imgur.com/jmUnsGC.jpg" width="200">
+<img src="https://imgur.com/BfI06PK.jpg" width="100"> <img src="https://imgur.com/jmUnsGC.jpg" width="200">
