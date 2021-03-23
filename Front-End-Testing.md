@@ -15,7 +15,7 @@ Test files must be named like: `MyComponent.test.js`
 Snapshot testing is used for React Components. [See here](https://jestjs.io/docs/snapshot-testing) for info on how and why to use snapshot testing.  
 `react-test-renderer` library is used. (*Note, Enzyme is not used due to a version incompatibility with Jest causing the generated snapshots to be broken. [See here.](https://stackoverflow.com/questions/54419342/jest-enzyme-shallowwrapper-is-empty-when-creating-snapshot)*)  
 
-For example
+For example:
 ```
 import React from "react";
 import ShallowRenderer from "react-test-renderer/shallow";
@@ -33,7 +33,7 @@ When this test is run for the first time, a snapshot will be generated in a `__s
 ## Unit Testing
 `enzyme` is used for other unit tests to verify intended functionality:  
 
-For example
+For example:
 ```
 import React from "react";
 import SelectWidgetsModal from ".";
