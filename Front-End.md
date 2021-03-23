@@ -41,7 +41,7 @@ src
 
 #### CalendarWidget:
 
-The aim of the calendar widget is to allow the user to keep track of the present day, week, month, or year. It allows the user to create, update, and delete events. 
+The aim of the `CalendarWidget` is to allow the user to keep track of the present day, week, month, or year. It allows the user to create, update, and delete events. 
 
 The calendar widget is implemented using the [React-Calendar package](https://www.npmjs.com/package/react-calendar). 
 
@@ -65,7 +65,7 @@ The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date
 ![DateTime component](https://imgur.com/xmNWxx0.jpg)
 
 #### SearchBar
-The `SearchBar` component is a Material UI InputBase component with an IconButton. On click, a search query will be sent to `www.google.co.nz/search`, which opens in a new tab.  
+The `SearchBar` component allows the user to perform a Google search. It is a Material UI InputBase component with an IconButton. On click, a search query will be sent to `www.google.co.nz/search`, which opens in a new tab.  
 
 ![SearchBar Component](https://imgur.com/mxnPeBV.jpg)  
 
