@@ -2,6 +2,9 @@
 FOCUS is built with [React](https://reactjs.org/).  
 [Material UI](https://material-ui.com/) and [Font Awesome](https://fontawesome.com/) are used for the application look and feel.
 
+# Styling
+[SCSS module](https://css-tricks.com/css-modules-part-1-need/) files are used for styling. That is, `style.module.scss` files are included within each component folder.
+
 # Structure
 ## File Structure
 (see [Coding Conventions](https://github.com/SE701Group2/daily-focus/wiki/Coding-Conventions) for more details on how to comply with this file structure)
