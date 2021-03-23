@@ -10,6 +10,7 @@ Please ensure that your components follow the below file structure:
 ```
 MyComponent/
 --- SubComponent/
+--- --- __snapshots__
 --- --- index.js
 --- --- style.module.scss
 --- --- SubComponent.test.js
