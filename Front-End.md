@@ -1,12 +1,10 @@
 # High-level architecture:
-FOCUS is built with [React](https://reactjs.org/). v16.14.0 is used for compatibility with the Enzyme testing library.  
-[Material UI](https://material-ui.com/) (core and icon) and [Font Awesome](https://fontawesome.com/) are used for the application look and feel.  
-[use-persisted-state](https://github.com/donavon/use-persisted-state) library is used to store data when an API endpoint is not yet available.
+* FOCUS is built with [React](https://reactjs.org/). v16.14.0 is used for compatibility with the Enzyme testing library.  
+* [Material UI](https://material-ui.com/) (core and icon) and [Font Awesome](https://fontawesome.com/) are used for the application look and feel.  
+* [use-persisted-state](https://github.com/donavon/use-persisted-state) library is used to store data when an API endpoint is not yet available.
 
 # Styling
 [SCSS module](https://css-tricks.com/css-modules-part-1-need/) files are used for styling. That is, `style.module.scss` files are included within each component folder.
-
-# Storage
 
 
 # High-Level Structure
