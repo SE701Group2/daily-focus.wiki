@@ -10,7 +10,7 @@
 |Jigao Zeng| <li>Create weather component based on the design and test it.</li> <li> Write front end environment setup Wiki.</li>
 |Pranavan Kailainathan| <li>Created and tested login endpoint</li><li>Set up authentication method of bearer token to validate user and tested such</li><li>Set up firebase project which holds the realtime database</li>
 |Vishnu Koilkandadai| <li> Developed and tested the PUT API endpoint for the To-Do list. </li> <li> Documented the coding conventions for the back-end team. </li>
-||
+|Sannan Hafeez| <li> Set up front-end development environment including: Prettier & ESLint configuration, pre-commit hooks for formatting, and adding required libraries. </li> <li> Created application header & inserted search bar into it. </li> <li> Created landing page/signup page. </li>
 ||
 ||
 ||
