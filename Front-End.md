@@ -48,7 +48,7 @@ The aim of the `CalendarWidget` is to allow the user to keep track of the presen
 
 The calendar widget is implemented using the [React-Calendar package](https://www.npmjs.com/package/react-calendar). 
 
-The widget has three components; the first component is the month view. The second component is the event list which will list the events of a selected day (current day by default) underneath the month view. The third is the add new event component where users can add new events to the selected day.
+The widget has three components; the first component is the month view. The second component is the event list which will list the events of a selected day (current day by default) underneath the month view. The third component is where users can add new events to the selected day.
 
 <img src="https://i.imgur.com/c0v6c98.png" width="200">
 
