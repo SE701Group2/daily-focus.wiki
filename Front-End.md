@@ -59,7 +59,7 @@ The widget has two components; the first component is the month view, the second
 
 #### Timer
 
-<img src="https://imgur.com/DfpnDZA.jpg" width="100">
+<img src="https://imgur.com/DfpnDZA.jpg" width="200">
 
 #### (WIP) Weather:
 
@@ -68,13 +68,13 @@ The widget has two components; the first component is the month view, the second
 #### DateTime
 The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date month` . The `setTimeout` method is used so that every minute the component will rerender and fetch the new time. DateTime component was created as a React functional component.  
 
-<img src="https://imgur.com/xmNWxx0.jpg" width="300">
+<img src="https://imgur.com/xmNWxx0.jpg" width="200">
 
 #### SearchBar
 The `SearchBar` component allows the user to perform a Google search. It is a Material UI InputBase component with an IconButton. On click, a search query will be sent to `www.google.co.nz/search`, which opens in a new tab.  
 
-<img src="https://imgur.com/mxnPeBV.jpg" width="300">
+<img src="https://imgur.com/mxnPeBV.jpg" width="700">
 
 #### SelectWidgetsModal
 
-<img src="https://imgur.com/BfI06PK.jpg" width="300"> <img src="https://imgur.com/jmUnsGC.jpg" width="300">
+<img src="https://imgur.com/BfI06PK.jpg" width="50"> <img src="https://imgur.com/jmUnsGC.jpg" width="200">
