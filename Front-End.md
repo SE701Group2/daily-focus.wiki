@@ -1,11 +1,15 @@
 # High-level architecture:
 FOCUS is built with [React](https://reactjs.org/). v16.14.0 is used for compatibility with the Enzyme testing library.  
-[Material UI](https://material-ui.com/) and [Font Awesome](https://fontawesome.com/) are used for the application look and feel.
+[Material UI](https://material-ui.com/) and [Font Awesome](https://fontawesome.com/) are used for the application look and feel.  
+[use-persisted-state](https://github.com/donavon/use-persisted-state) library is used to store data when an API endpoint is not yet available.
 
 # Styling
 [SCSS module](https://css-tricks.com/css-modules-part-1-need/) files are used for styling. That is, `style.module.scss` files are included within each component folder.
 
-# Structure
+# Storage
+
+
+# High-Level Structure
 (see [Coding Conventions](https://github.com/SE701Group2/daily-focus/wiki/Coding-Conventions) for more details on how to comply with this file structure)
 ```
 src
@@ -51,9 +55,14 @@ The widget has two components; the first component is the month view, the second
 
 #### ToDoList:
 
+Todolist items are stored in local storage with the key `"todoList"`
+Accumulated Task Points for use in the plant game are stored in local storage with the key `"taskPoints"`. Task points increment when a to do list item is checked off, and decrement to a minimum of 0 when one is unchecked.
+
 <img src="https://imgur.com/oglqVZz.jpg" width="200">
 
 #### PlantButton
+
+Plant growing progress is stored in local storage with the key `"progress"`. Task points are decrement to a minimum of 0 when the watering can is clicked.
 
 <img src="https://imgur.com/cr1yKIo.jpg" width="50"> <img src="https://imgur.com/JWgAgYa.jpg" width="300">
 
@@ -77,4 +86,5 @@ The `SearchBar` component allows the user to perform a Google search. It is a Ma
 
 #### SelectWidgetsModal
 
+Selected widgets are stored in local storage with the key `"selectedWidgets"`
 <img src="https://imgur.com/BfI06PK.jpg" width="100"> <img src="https://imgur.com/jmUnsGC.jpg" width="200">
