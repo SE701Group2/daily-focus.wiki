@@ -122,6 +122,7 @@ This project has a preference for styling using module.scss files. Auto-generate
 - Each functional block should be indented by one tab space or four regular spaces.
 - Refrain from using code with too many nested blocks, limit to a maximum of 4 levels.
 - Make sure to leave each symbol spaced from one another, unless dealing with parentheses, or section commas/semicolons.
+- Keep object-key pairs in the same line.
 
 **Do:**
 ```
@@ -158,11 +159,12 @@ for( let i=0;i<100;i++ ){
 - Stick to "PascalCase" for classes, and "camelCase" for variables, functions, and properties.
 - Usage of acronyms or abbreviations should be commented if not common.
 
+### File Structure
+
+- Use same file structure as frontend.
+- Organise test files into a separate folder.
+- API endpoint types must be clearly labelled in the filename.
+
 ### General
 
 - Prioritise "const" and "let" over "var" wherever possible.
-- Keep object-key pairs in the same line.
-
-## File Structure
-
-- Use same file structure as frontend.
