@@ -55,7 +55,7 @@ The widget has two components; the first component is the month view, the second
 
 #### (WIP) Weather:
 
-### Header Components: 
+### Other Components: 
 
 #### SearchBar
 
