@@ -73,7 +73,7 @@ The `DateTime` component shows the date in the format of `hh:mm AM/PM | day date
 #### SearchBar
 The `SearchBar` component allows the user to perform a Google search. It is a Material UI InputBase component with an IconButton. On click, a search query will be sent to `www.google.co.nz/search`, which opens in a new tab.  
 
-<img src="https://imgur.com/mxnPeBV.jpg" width="600">
+<img src="https://imgur.com/mxnPeBV.jpg" width="500">
 
 #### SelectWidgetsModal
 
