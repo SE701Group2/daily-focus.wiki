@@ -16,6 +16,7 @@ src
 --- images
 --- pages
 --- index.js
+--- style.css
 ```
 
 ## App
