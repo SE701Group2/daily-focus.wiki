@@ -18,6 +18,12 @@ MyComponent/
 --- style.module.scss
 --- MyComponent.test.js
 ```
+Additional util functions should be named with camel case.
+
+### Example
+
+The PlantButton component provides a good example of this file structure being used. The top level `PlantButton` component contains a `PlantTreesModal`. The modal contains a `ControlButton`, `Plant`, and `UserFeedback` components. Note the camel case stateUtils.js file. 
+![PlantButton file structure](https://imgur.com/tUKANP1.png)
 
 ## React/JSX Style Convention
 The following convention is partially adopted from the [Airbnb React/JSX Style Guide](https://airbnb.io/javascript/react/)
