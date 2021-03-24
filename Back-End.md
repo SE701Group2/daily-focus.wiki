@@ -6,6 +6,7 @@
 * The server communicates with Google Firebase for reading/writing from the database and for authentication. 
   * The Realtime Database in Google Firebase stores user objects (as defined below).
   * Firebase Authentication is used for authenticating users with email and password.
+  * Initialization of firebase is done in firebase.js, and a database instance is exported for use.
 
 # Data Model
 Data will be stored in a JSON format in the real-time database:
