@@ -14,7 +14,7 @@
 |Joel Shin| <li>Created and tested POST endpoint for the To-do List component.</li><li>Wrote backend environment setup for the Wiki.</li>
 |Daniel Yeom| <li>Developed the functionality of the calendar widget and its sub-components.</li><li>Wrote frontend documentation for the calendar widget.</li>
 |Tommy Shi| <li>Set up the coding convention for the frontend in the wiki</li><li>Implemented the todo list widget of the application</li><li>Work with Raymond to confirm the requirement of the API endpoints for the todo list, including request/response body schema</li>
-|Michael Pham| <li>Worked with Daniel Yeom in the implementation (functionalities and styling) of the calendar widget</li><li>Initialized wiki page for frontend architecture and documentation for the calendar widget</li><li>Co-authored README.md with Jenna Kumar for the backend</li><li>Assisted Kenneth Zhu in setting up his work flow, and also Ming's assigned issue</li>
+|Michael Pham| <li>Worked with Daniel Yeom in the implementation (functionalities and styling) of the calendar widget</li><li>Initialized wiki page for frontend architecture and documentation for the calendar widget</li><li>Assisted Kenneth Zhu in setting up his work flow, and also Ming's assigned issue</li>
 ||
 ||
 ||
