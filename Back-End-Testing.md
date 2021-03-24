@@ -1,8 +1,9 @@
 # Unit Testing
 
-Jest and Supertest will be used for unit testing the API endpoints
+## Libraries
+Jest and Supertest are used for unit testing the API endpoints
 
-See for more information:
+For more information see:
 https://www.rithmschool.com/courses/intermediate-node-express/api-tests-with-jest  
 https://jestjs.io/docs/25.x/mock-functions
 
@@ -15,7 +16,6 @@ npm test
 Test files must be named like: `name.test.js`   
    
 Firebase instances and Firebase RealTime database instances should be mocked.
-
 An example of mocking a firebase instance is:
 ```
 // mockFirebase.js
