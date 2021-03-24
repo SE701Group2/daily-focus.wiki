@@ -18,6 +18,6 @@
 |Charlie Yang| <li> Front end UI design - Landing page, homepage, and weather widget</li><li> Implemented the widgets dashboard (homepage)</li><li> Implemented persisted state to share data across components</li><li> Contributed in styling of the weather component (currently still incomplete) </li>
 |Zichun Lin| <li>Clean up create-react-app auto-generated files</li>
 |Rui Yang|<li>Created and tested Delete endpoint for the To-do List component.</li><li>Wrote _GitHub Workflow - Forking_ , _Architecture - Backend - Delete to-do list_ sections of the Wiki.</li>
-|Jenna Kumar| <li> Researched how firebase authentication would be done</li><li>Set-up firebase in the server</li> <li>Created and tested /signup endpoint</li> <li>Created mocks for unit testing and guided other members through testing</li> <li>Created mocks for unit testing and guided other members through testing</li>  <li> Backend architecture documentation </li> <li> Backend testing documentation </li> <li> Created README for backend</li> 
+|Jenna Kumar| <li> Researched how firebase authentication would be done</li><li>Set-up firebase in the server</li> <li>Created and tested /signup endpoint</li> <li>Created Firebase mocks for unit testing and guided other members through testing</li>  <li> Backend architecture documentation </li> <li> Backend testing documentation </li> <li> Created README for backend</li> 
 ||
 ||
