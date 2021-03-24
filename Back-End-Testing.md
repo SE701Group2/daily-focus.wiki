@@ -2,8 +2,8 @@
 
 Jest and Supertest will be used for unit testing the API endpoints
 
-See:
-https://www.rithmschool.com/courses/intermediate-node-express/api-tests-with-jest
+See for more information:
+https://www.rithmschool.com/courses/intermediate-node-express/api-tests-with-jest  
 https://jestjs.io/docs/25.x/mock-functions
 
 ## Running tests
