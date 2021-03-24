@@ -1,9 +1,9 @@
 # High-level architecture:
-A Node JS Express server is used as a REST API and acts as a logic tier.
- API endpoints are located in the routes folder.
-Currently there are endpoints for signing in (signup.js), logging in (login.js), and CRUD endpoints for To-do list items (todo.js).  
+* A Node JS Express server is used as a REST API and acts as a logic tier.  
+  API endpoints are located in the routes folder.  
+  Currently there are endpoints for signing in (signup.js), logging in (login.js), and CRUD endpoints for To-do list items (todo.js).  
 
-The server communicates with Google Firebase for reading/writing from the database and for authentication. The Realtime Database in Google Firebase stores user objects (as defined below), while Firebase Authentication is used for authenticating users with email and password.
+* The server communicates with Google Firebase for reading/writing from the database and for authentication. The Realtime Database in Google Firebase stores user objects (as defined below), while Firebase Authentication is used for authenticating users with email and password.
 
 # Data Model
 Data will be stored in a JSON format in the real-time database:
