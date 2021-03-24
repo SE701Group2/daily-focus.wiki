@@ -33,6 +33,6 @@ All members are listed in alphabetical order.
 | Joel Shin             | jshi213 | [jshi213](https://github.com/jshi213)                     |
 | Jonathan Thamrin      | jtha740 | [jonathan-thamrin](https://github.com/jonathan-thamrin)   |
 | Pranavan Kailainathan | pjeg366 | [pranavan10](https://github.com/pranavan10)               |
-| Raymond Chiu          | rchi385 | [raymondhonsumchiu](https://github.com/raymondhonsumchiu) |
+| **_Raymond Chiu_**       | rchi385 | [raymondhonsumchiu](https://github.com/raymondhonsumchiu) |
 | Rui Yang              | ryan412 | [LincRui](https://github.com/LincRui)                     |
 | Vishnu Koilkandadai   | skoi863 | [vkoil](https://github.com/vkoil)                         |
