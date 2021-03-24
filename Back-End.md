@@ -1,6 +1,6 @@
 # High-level architecture:
-A Node JS Express server is used as a REST API and acts as a logic tier. Currently, within the API, there are endpoints for signing in, logging in, and CRUD endpoints for To-do list items.
-The server communicates with Google Firebase for reading/writing from database and for authentication. The Real-time database in Google Firebase stores user objects defined below, while Firebase Authentication is used authentication users through email and passowrd.
+A Node JS Express server is used as a REST API and acts as a logic tier. Currently, within the API, there are endpoints for signing in, logging in, and CRUD endpoints for To-do list items.  
+The server communicates with Google Firebase for reading/writing from database and for authentication. The Real-time database in Google Firebase stores user objects defined below, while Firebase Authentication is used for authenticating users with email and password.
 
 # Data Model
 Data will be stored in a JSON format in the real-time database:
@@ -53,9 +53,9 @@ Reading and writing to database
 https://firebase.google.com/docs/database/web/read-and-write
 
 # Authentication
-Authentication will be done by Google Firebase using email and password.
+Authentication is done by Google Firebase using email and password.
 Once a user signups using their email and password, Firebase authentication will create a user.
-Each user has a generate user id and token.
+Each user has a generated user id and token.
 
 
 e.g
@@ -77,12 +77,17 @@ https://firebase.google.com/docs/auth/web/password-auth
 Firebase authentication can identify the user based on this token and can return the user id.
 
 
-This works as follows:
+This works as follows in the auth.js file:
 
 ```
- admin
+//auth.js
+   admin
             .auth()
             .verifyIdToken(idToken)
+            .then((token) => {
+                const UUID = token.user_id;
+                resolve(UUID);
+            })
 ```
 
 Thus, this token should be sent in the HTTP Authorization request header for every API endpoint related to a user.
