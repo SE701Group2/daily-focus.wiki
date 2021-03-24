@@ -16,6 +16,7 @@
 |Tommy Shi| <li>Set up the coding convention for the frontend in the wiki</li><li>Implemented the todo list widget of the application</li><li>Work with Raymond to confirm the requirement of the API endpoints for the todo list, including request/response body schema</li>
 |Michael Pham| <li>Worked with Daniel Yeom in the implementation (functionalities and styling) of the calendar widget</li><li>Initialized wiki page for frontend architecture and documentation for the calendar widget</li><li>Assisted Kenneth Zhu in setting up his work flow, and also Ming's assigned issue</li>
 |Charlie Yang| <li> Front end UI design - Landing page, homepage, and weather widget</li><li> Implemented the widgets dashboard (homepage)</li><li> Implemented persisted state to share data across components</li><li> Contributed in styling of the weather component (currently still incomplete) </li>
+|Zichun Lin| <li>Clean up create-react-app auto-generated files</li>
 ||
 ||
 ||
