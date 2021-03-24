@@ -15,7 +15,7 @@ npm test
 ## Creating tests
 Test files must be named like: `name.test.js`   
    
-Firebase instances and Firebase RealTime database instances should be mocked.
+Firebase instances and Firebase RealTime database instances should be mocked.   
 An example of mocking a firebase instance is:
 ```
 // mockFirebase.js
