@@ -1,5 +1,7 @@
 # High-level architecture:
-A Node JS Express server is used as a REST API and acts as a logic tier. Currently, within the API, there are endpoints for signing in, logging in, and CRUD endpoints for To-do list items.  
+A Node JS Express server is used as a REST API and acts as a logic tier.
+ API endpoints are located in the routes folder.
+Currently there are endpoints for signing in (signup.js), logging in (login.js), and CRUD endpoints for To-do list items (todo.js).  
 
 The server communicates with Google Firebase for reading/writing from the database and for authentication. The Realtime Database in Google Firebase stores user objects (as defined below), while Firebase Authentication is used for authenticating users with email and password.
 
@@ -55,12 +57,13 @@ https://firebase.google.com/docs/database/web/read-and-write
 
 # Authentication
 Authentication is done by Google Firebase using email and password.
-Once a user signups using their email and password, Firebase authentication will create a user.
+Once a user signups using their email and password, Firebase Authentication will create a user.
 Each user has a generated user id and token.
 
 
-e.g
+e.g:
 ```
+//signup.js
    firebase
         .auth()
         .createUserWithEmailAndPassword(newUser.email, newUser.password)
@@ -72,11 +75,10 @@ e.g
 
 
 For more information:
-https://firebase.google.com/docs/auth/web/password-auth
-
+https://firebase.google.com/docs/auth/web/password-auth  
+   
 
 Firebase Authentication can identify the user based on this token and can return the user id.
-
 
 This is done in the authorise function in the auth.js file:
 
