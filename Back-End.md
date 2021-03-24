@@ -1,6 +1,7 @@
 # High-level architecture:
 A Node JS Express server is used as a REST API and acts as a logic tier. Currently, within the API, there are endpoints for signing in, logging in, and CRUD endpoints for To-do list items.  
-The server communicates with Google Firebase for reading/writing from database and for authentication. The Real-time database in Google Firebase stores user objects defined below, while Firebase Authentication is used for authenticating users with email and password.
+
+The server communicates with Google Firebase for reading/writing from the database and for authentication. The Real-time database in Google Firebase stores user objects (as defined below), while Firebase Authentication is used for authenticating users with email and password.
 
 # Data Model
 Data will be stored in a JSON format in the real-time database:
@@ -47,7 +48,7 @@ Data will be stored in a JSON format in the real-time database:
 }
 
 ```
-Reading and writing to database
+Reading and writing to the database
 
 
 https://firebase.google.com/docs/database/web/read-and-write
