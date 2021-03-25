@@ -66,7 +66,7 @@ Plant growing progress is stored in local storage with the key `"progress"`. Tas
 <img src="https://imgur.com/cr1yKIo.jpg" width="50"> <img src="https://imgur.com/JWgAgYa.jpg" width="300">
 
 #### Timer
-On click of Start, the timer will start counting up. On click of Stop, the count will pause. The current progress of the timer is stored in local state so it will reset on page refresh.
+On click of Start, the timer will start counting up. On click of Stop, the count will pause. The current progress of the timer is stored in local state so it will reset on page refresh.  
 <img src="https://imgur.com/DfpnDZA.jpg" width="200">
 
 #### (WIP) Weather:
