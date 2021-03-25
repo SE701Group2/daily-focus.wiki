@@ -4,7 +4,7 @@
 |--------------------------|----------------------------------------------------------|
 |Charlie Yang| <li> Front end UI design - Landing page, homepage, and weather widget</li><li> Implemented the widgets dashboard (homepage)</li><li> Implemented persisted state to share data across components</li><li> Contributed in styling of the weather component (currently still incomplete) </li>
 |Di Kun Ong| <li>Front end UI design - Figma board setup, landing page, calendar widget, overall consistency adjustments</li><li>Created initial set of GitHub issues for documentation</li><li>Managed GitHub Projects board for overall progress tracking</li><li>Wrote wiki structure and several pages of documentation</li><li>Initial investigations into testing </li><li>Implemented login page including successful end-to-end API call for authentication</li><li>Adjusted styling in the header/body and all components for consistency and demo-readiness</li><li>Prepared and presented in the demonstration</li>
-|Henderikus Parekowhai|
+|Henderikus Parekowhai|<li>Front end UI design - designed logo, designed icon, landing page, sign up, sign in, timer widget, main dashboard layout</li><li>Developed the Timer widget </li><li>Created and filled in parts of the design wiki pages</li>
 |Steven Ho| <li>Front end UI design - landing page, sign up, to do list widget, select widget modal</li><li>Implemented the select widget modal and wrote tests for them </li><li>Set up front end testing framework via enzyme</li><li>Created the pull request section of the wiki</li><li>Created pull request template for the repository</li>
 
 ## Team Frontend
