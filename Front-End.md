@@ -6,6 +6,17 @@
 # Styling
 [SCSS module](https://css-tricks.com/css-modules-part-1-need/) files are used for styling. That is, `style.module.scss` files are included within each component folder.
 
+## Displaying widgets correctly
+
+Widgets are currently laid out in a flex container. (Ideally, this would be replaced with a [CSS Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) solution for better alignment with incomplete rows.) Each widget is contained within a styled div that enforces a width of 340px.
+
+```
+<div className={styles.widget}>
+    <WidgetName />
+</div>
+```
+
+Accordingly, widgets should not attempt to make any assumptions about their sizing, but instead size themselves to `width: 100%;`, thus deferring to the parent container.
 
 # High-Level Structure
 (see [Coding Conventions](https://github.com/SE701Group2/daily-focus/wiki/Coding-Conventions) for more details on how to comply with this file structure)
