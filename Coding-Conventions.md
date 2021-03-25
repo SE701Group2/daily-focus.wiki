@@ -157,7 +157,7 @@ for( let i=0;i<100;i++ ){
 
 ### Naming
 
-- Functions, variables, and prototype names must be meaningful.
+- Function, variable, and prototype names must be meaningful.
 - Stick to "PascalCase" for classes, and "camelCase" for variables, functions, and properties.
 - Usage of acronyms or abbreviations should be commented if not common.
 
