@@ -8,6 +8,40 @@
   * Firebase Authentication is used for authenticating users with email and password.
   * Initialization of firebase is done in firebase.js, and a database instance (which can be read and written to) is exported.
 
+# File/Folder Structure (most important sections)
+```
+server
+|--- bin
+     |    www
+|--- mocks
+|--- routes
+|--- tests
+|--- utils
+|   app.js
+|   rest_of_files
+```
+
+### bin - www
+The bin folder stores the www file. This file is essentially the configuration file for the express server, indicating which port it will be listening/run on.
+
+### mocks
+This folder includes all the mocked data/functions used for testing.
+
+### routes
+This folder is where the API endpoints sit. Each file in this folder represents a different route, in which different endpoints reside. E.g. todo.js represents /todo.
+
+### tests
+tests contains all the unit test suite files that will be run when npm test is called. Note that all files must be named ___.test.js so that Jest recognises them as test suites.
+
+### utils
+This is where all the helper functions should reside.
+
+### app.js
+This file is the "main" file of the backend server and holds, sets and stores all the routing for the express server and any other express related configurations.
+
+### The rest of the files
+The rest of the files sitting in the server folder include firebase files e.g. firebase.json, and the npm package files.
+
 # Data Model
 Data will be stored in a JSON format in the real-time database:
 
