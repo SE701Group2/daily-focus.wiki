@@ -30,7 +30,7 @@
 ## Design
 
 - [Design System](https://github.com/SE701Group2/daily-focus/wiki/Design-System)
-- Hi-Fi Prototypes
+- [Hi-Fi Prototypes](https://github.com/SE701Group2/daily-focus/wiki/Hi-Fi-Prototypes)
 
 ## Meeting Minutes
 - Full Team Meetings
