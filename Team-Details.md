@@ -8,7 +8,7 @@ All members are listed in alphabetical order.
 | Name                  | UPI     | Github Username                                     |
 | --------------------- | ------- | --------------------------------------------------- |
 | Charlie Yang          | xyan765 | [Chuppay](https://github.com/Chuppay)               |
-| Di Kun Ong            | dngo711 | [dikunong](https://github.com/dikunong)             |
+| **__Di Kun Ong__**    | dngo711 | [dikunong](https://github.com/dikunong)             |
 | Henderikus Parekowhai | hpar537 | [HenderikusP](https://github.com/HenderikusP)       |
 | Steven Ho             | kho103  | [kcho9906](https://github.com/kcho9906)             |
 
