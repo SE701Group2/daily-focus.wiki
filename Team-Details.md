@@ -24,6 +24,7 @@ All members are listed in alphabetical order.
 | Michael Pham        | tpha585 | [mikefam](https://github.com/mikefam)               |
 | Sannan Hafeez       | shaf435 | [sannan06](https://github.com/sannan06)             |
 | Tommy Shi           | yshi428 | [tommyshi55](https://github.com/tommyshi55)         |
+| Zichun Lin          |         | [bbqnvd](https://github.com/bbqnvd)                 |
 
 ## Team Backend
 
@@ -33,6 +34,6 @@ All members are listed in alphabetical order.
 | Joel Shin             | jshi213 | [jshi213](https://github.com/jshi213)                     |
 | Jonathan Thamrin      | jtha740 | [jonathan-thamrin](https://github.com/jonathan-thamrin)   |
 | Pranavan Kailainathan | pjeg366 | [pranavan10](https://github.com/pranavan10)               |
-| **_Raymond Chiu_**       | rchi385 | [raymondhonsumchiu](https://github.com/raymondhonsumchiu) |
+| **_Raymond Chiu_**    | rchi385 | [raymondhonsumchiu](https://github.com/raymondhonsumchiu) |
 | Rui Yang              | ryan412 | [LincRui](https://github.com/LincRui)                     |
 | Vishnu Koilkandadai   | skoi863 | [vkoil](https://github.com/vkoil)                         |
