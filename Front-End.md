@@ -71,6 +71,7 @@ On click of Start, the timer will start counting up. On click of Stop, the count
 
 #### (WIP) Weather:
 The `Weather` component contains three parts: the current weather situation, 6-hour weather forecast and 5-days weather forecast.
+
 <img src="https://user-images.githubusercontent.com/55303960/112423628-e36bc100-8d97-11eb-9aee-ab856f0482c9.jpg" width="200">
 
 ### Other Components: 
