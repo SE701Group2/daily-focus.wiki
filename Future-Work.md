@@ -14,6 +14,7 @@ Future work for this project will include as follows:
 - See issues with the Bug label
 
 # Unfinished Issues
+- Issue 105: Refactor CSS for consistency across components
 - Issue 98: Plant games always opens with first tree image (seed) no matter the player's progress
 - Issue 96: Add database validation for Firebase API
 - Issue 82: Link 'Sign Up' button on landing page to endpoint
