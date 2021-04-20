@@ -46,4 +46,4 @@
 | --------------------- | ------- | ---------------------------------------------- |
 | Jordy Evans          | jeva126| [jeva126](https://github.com/jeva126)  |
 | Xinyi Guo     | xguo679|  [xinyi98](http://github.com/xinyi98)        |
-|            ||          |
+| Alexander Bell           | abel926| [brickahax64](http://github.com/brickahax64) |
