@@ -14,4 +14,11 @@
 | Daniel Dowling        | ddow731 | [DanielDowling999](https://github.com/DanielDowling999) |
 | Sarah Trenberth       | stre757 | [saaaaraaaah](https://github.com/saaaaraaaah)           |
 
+## To-Do List Widget
+
+| Name                  | UPI     | Github Username                                |
+| --------------------- | ------- | ---------------------------------------------- |
+| Ingemar Watt          | ddow731 | [IngemarWatt](https://github.com/IngemarWatt)  |
+| Jesse Zeng            | stre757 | [jzen349](https://github.com/jzen349)          |
+
 
