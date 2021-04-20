@@ -44,5 +44,5 @@
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Jordy Evans | <li>Set up news API functionality </li><li>Unit testing of api functionality</li> <li>Other unit testing with team</li> 
-|.      | <li>Updated wiki to match new changes</li>
+|.      | <li></li>
 |.      | <li></li>
