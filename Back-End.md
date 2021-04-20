@@ -332,6 +332,24 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
  > * 200 if entry deletion is successful
  > * 401 if the auth token is invalid
 
+## Verifying Login Tokens
+* Method: POST
+* URI: /verifyToken
+* Request header: {authorization: "Bearer ___token___"}
+  
+> ```
+>  {
+>    authorization : "Bearer ___token___"
+>  }
+>  ```
+
+* Response code & payload: 
+ > * 200 if the authentication token is valid
+ ​> { validity: true}
+ > * 401 if the authentication token is invalid
+ ​> { validity: false }
+
+
 
 
 
