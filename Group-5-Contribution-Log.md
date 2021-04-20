@@ -47,7 +47,7 @@
 |--------------------------|----------------------------------------------------------|
 |Jordy Evans | <li>Set up news API functionality </li><li>Unit testing of api functionality</li> <li>Other unit testing with team</li> 
 |Xinyi Guo     | <li>News widget preview</li><li>Add news widget to the body</li>
-|.      | <li></li>
+|Alexander Bell | <li>Setup base for news widget</li> <li>Styled news widget content</li> <li>Unit testing news widget</li>
 
 ## Plant Game Team
 
