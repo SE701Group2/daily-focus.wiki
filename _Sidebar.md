@@ -5,6 +5,11 @@
 - [Team Details](https://github.com/SE701Group2/daily-focus/wiki/Team-Details)
 - [Contributions Log](https://github.com/SE701Group2/daily-focus/wiki/Contributions-Log)
 
+## Team (Assignment 1)
+
+- [Team Details](https://github.com/SE701Group2/daily-focus/wiki/Team-Details)
+- [Contributions Log](https://github.com/SE701Group2/daily-focus/wiki/Contributions-Log)
+
 ## Contributing
 
 - [Environment Setup](https://github.com/SE701Group2/daily-focus/wiki/Environment-setup)
