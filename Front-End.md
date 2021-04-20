@@ -63,6 +63,10 @@ The widget has three components; the first component is the month view. The seco
 
 <img src="https://i.imgur.com/c0v6c98.png" width="200">
 
+#### QuoteOfTheDayWidget:
+
+The aim of the "QuoteOfTheDayWidget" is to show the user entertaining/inspirational/knowledgeable quotes. The widget also allows the user to change the categories of quotes that the user gets.
+
 #### ToDoList:
 The `ToDoList` component has two views: `UpcomingToDO` and `TodaysToDo`. The items that appear on each list depend on the date that was set for the todo item when it was created.
 Todolist items are stored in local storage with the key `"todoList"`
