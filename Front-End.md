@@ -67,6 +67,12 @@ The widget has three components; the first component is the month view. The seco
 
 The aim of the "QuoteOfTheDayWidget" is to show the user entertaining/inspirational/knowledgeable quotes. The widget also allows the user to change the categories of quotes that the user gets.
 
+The "QuoteOfTheDayWidget" utilizes the following APIs in order to get the quotes needed.
+
+The "QuoteOfTheDayWidget" has three components; the first is the "SwitchCategory" component which allows the user to switch the category of the quote shown. The second component is the "QuoteContent" component which displays the quote and the author to the user. The third component is the "QuoteOfTheDay" component which holds the "SwitchCategory" component and the "QuoteContent" component together.
+
+<img src= help please
+
 #### ToDoList:
 The `ToDoList` component has two views: `UpcomingToDO` and `TodaysToDo`. The items that appear on each list depend on the date that was set for the todo item when it was created.
 Todolist items are stored in local storage with the key `"todoList"`
