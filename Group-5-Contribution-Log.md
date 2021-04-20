@@ -2,8 +2,8 @@
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Daniel Kim| <li> Designed and built the "SelectCategory" component within the Quote of the Day Widget</li><li>Added functionality of being able to change categories for the quotes displayed</li><li>Added styling and author for the quote shown</li><li>Setup testing for Quote of the Day components</li> 
-|Max Gurr|
+|Daniel Kim| <li>Key contributor for Quote of the Day component functionality & design</li><li>Implemented screen switching (between showing quote and selecting category) </li>Added functionality of being able to change categories for the quotes displayed</li><li>Added styling and author for the quote shown</li><li>Setup testing for Quote of the Day components</li>
+|Max Gurr| <li>Key contributor for Quote of the Day component functionality & design</li><li>Implemented API fetching functionality & data parsing</li><li>Implemented loading screen</li><li>Helped implement category switching</li><li>Testing</li>
 
 ## Fact of the Day Team
 *Note: This component was made using peer programming hence the contributions are the same.
@@ -26,11 +26,13 @@
 |--------------------------|----------------------------------------------------------|
 |Ingemar Watt| <li>Added start time, start date, end time and end date functionality to the to-do list component</li><li>Updated testing of the to-do list</li> 
 |Jesse Zeng| <li>Updated wiki to match new changes</li>
+|Max Gurr| <li>Fixed styling & layout issues</li>
 
 ## Signup and Login Team
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Lucas Gao| <li>Adding form submission functionalities to Sign up page</li> <li>Fix login page to call API and store token correctly</li>  <li>Implementing a backend API for verifyToken</li>  <li>Adding private route and implementing AuthContext to use for private routes</li>  <li>Adding team members to the Github Repo and liaise with team 2 for repository access</li>
+|Max Gurr| <li>Assisted with requests body validation & tests</li>
 
 ## Weather Team
 
