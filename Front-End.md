@@ -101,7 +101,7 @@ On click of Start, the timer will start counting up. On click of Stop, the count
 #### Weather:
 The `Weather` component contains three parts: the current weather situation, 6-hour weather forecast and 5-days weather forecast. It calls on an external Weather API (OpenWeatherMap: https://openweathermap.org/) to display the weather of the user's current location. If the user does not allow the website access to their location, then the weather widget will default to displaying the weather in Auckland, New Zealand.
 
-<img src="https://imgur.com/OQAxZxX.jpg" width="200">
+<img src="https://imgur.com/OQAxZxX.jpg" width="300">
 
 #### Fact of the Day:
 When the component is added, the fact of the day will display today's fact. Additionally, there is a button to generate a random fact. This component uses the Fact API (Random Useless Fact: https://uselessfacts.jsph.pl/) to generate today's fact and random facts.
@@ -135,4 +135,4 @@ The `SearchBar` component allows the user to perform a Google search. It is a Ma
 
 Selected widgets are stored in local storage with the key `"selectedWidgets"`  
 
-<img src="https://imgur.com/BfI06PK.jpg" width="100"> <img src="https://imgur.com/5DX2p4p.jpg" width="250">
+<img src="https://imgur.com/BfI06PK.jpg" width="100"> <img src="https://imgur.com/5DX2p4p.jpg" width="300">
