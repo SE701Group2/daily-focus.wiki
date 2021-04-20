@@ -11,3 +11,11 @@
 |--------------------------|----------------------------------------------------------|
 |Kenny Tang| <li>Designed the Quote of the Day Widget</li><li>Added functionality to retrieve today's fact of the day on render<li>Added functionality to retrieve random fact</li><li>Setup testing for Fact of the Day component</li><li>added styling for Fact of the Day component</li>
 |Gurpreet Singh| <li>Designed the Quote of the Day Widget</li><li>Added functionality to retrieve today's fact of the day on render<li>Added functionality to retrieve random fact</li><li>Setup testing for Fact of the Day component</li><li>added styling for Fact of the Day component</li>
+
+## Spotify Team
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Dong-Mei Lim| <li>Contributed to Spotify API user login</li><li>Store and manage access and refresh token to keep users logged in</li>
+|Francis Lee| 
+|Tushar Thakur| 
+|Yuno Oh| 
