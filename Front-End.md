@@ -94,13 +94,13 @@ Plant growing progress is stored in local storage with the key `"progress"`. Tas
 <img src="https://imgur.com/cr1yKIo.jpg" width="50"> <img src="https://imgur.com/JWgAgYa.jpg" width="300">
 
 #### Timer
-On click of Start, the timer will start counting up. On click of Stop, the count will pause. The current progress of the timer is stored in local state so it will reset on page refresh.  
-<img src="https://imgur.com/DfpnDZA.jpg" width="300">
+On click of Start, the timer will start counting up. On click of Stop, the count will pause. One Reset, the timer will stop and reset to 0.
+<img src="https://imgur.com/ipXkSoH.jpg" width="300">
 
 #### Weather:
 The `Weather` component contains three parts: the current weather situation, 6-hour weather forecast and 5-days weather forecast. It calls on an external Weather API (OpenWeatherMap: https://openweathermap.org/) to display the weather of the user's current location. If the user does not allow the website access to their location, then the weather widget will default to displaying the weather in Auckland, New Zealand.
 
-<img src="https://user-images.githubusercontent.com/55303960/112423628-e36bc100-8d97-11eb-9aee-ab856f0482c9.jpg" width="200">
+<img src="https://imgur.com/OQAxZxX" width="200">
 
 #### Fact of the Day:
 When the component is added, the fact of the day will display today's fact. Additionally, there is a button to generate a random fact. This component uses the Fact API (Random Useless Fact: https://uselessfacts.jsph.pl/) to generate today's fact and random facts.
