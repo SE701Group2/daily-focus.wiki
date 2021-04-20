@@ -108,7 +108,7 @@ When the component is added, the fact of the day will display today's fact. Addi
 <img src="https://imgur.com/kJ7hLBg.jpg" width="300">
 
 #### Spotify Player:
-This widget allows the user to play songs via Spotify. It uses the [Spotify Web API](https://developer.spotify.com/documentation/web-api/) to do this.
+If the user has a premium Spotify account, they can login through this widget and play music. However, it is not a web player and needs its own instance of Spotify running (e.g Spotify for Desktop or Spotify app on mobile). The default music is from the public playlist "[lofi hip hop music - beats to relax/study to](https://open.spotify.com/user/chilledcow/playlist/0vvXsWCC9xrXsKd4FyS8kM)", but the user can select their own playlist in their Spotify instance if the user wishes. This widget uses the [Spotify Web API](https://developer.spotify.com/documentation/web-api/).
 
 <img src="https://i.imgur.com/ECMWkg3.png" width="300">
 
