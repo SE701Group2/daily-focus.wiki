@@ -38,3 +38,11 @@
 |--------------------------|----------------------------------------------------------|
 |Daniel Dowling| <li>Refactored existing Weather Widget</li><li>Created unit and api endpoint tests for the widget</li><li>Assisted with debugging the loading icon</li><li>Integrated widget into the system</li>
 |Sarah Trenberth| <li>Refactored existing Weather Widget</li><li>Functionality to retrieve user's weather at their current location</li><li>Added loading icon</li><li>Assisted with testing</li>
+
+## News Widget Team
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Jordy Evans | <li>Set up news API functionality </li><li>Unit testing of api functionality</li> <li>Other unit testing with team</li> 
+|.      | <li>Updated wiki to match new changes</li>
+|.      | <li></li>
