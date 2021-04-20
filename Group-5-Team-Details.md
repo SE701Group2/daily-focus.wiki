@@ -54,7 +54,7 @@
 | Name                  | UPI     | Github Username                                |
 | --------------------- | ------- | ---------------------------------------------- |
 | Tessa Gush          | tgus645| [TessaGush](https://github.com/TessaGush)  |
-|      | |  []()        |
+| Harrison Warahi     | hwar042| [hwar042](https://github.com/hwar042)      |
 
 ## Signup and Login
 
