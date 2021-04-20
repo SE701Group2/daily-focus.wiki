@@ -2,8 +2,8 @@
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Daniel Kim| <li>Key contributor for Quote of the Day component functionality & design</li><li>Implemented screen switching (between showing quote and selecting category) </li>Added functionality of being able to change categories for the quotes displayed</li><li>Added styling and author for the quote shown</li><li>Setup testing for Quote of the Day components</li>
-|Max Gurr| <li>Key contributor for Quote of the Day component functionality & design</li><li>Implemented API fetching functionality & data parsing</li><li>Implemented loading screen</li><li>Helped implement category switching</li><li>Testing</li>
+|Daniel Kim| <li>Quote of the Day component overall design</li><li>Implemented screen switching (between showing quote and selecting category) </li>Added functionality of being able to change categories for the quotes displayed</li><li>Added styling and author for the quote shown</li><li>Setup testing for Quote of the Day components</li><li>Made widget SVG image</li>
+|Max Gurr| <li>Quote of the Day component styling details</li><li>Implemented API fetching functionality & data parsing</li><li>Implemented loading screen</li><li>Helped implement category switching</li><li>Testing</li>
 
 ## Fact of the Day Team
 *Note: This component was made using peer programming hence the contributions are the same.
