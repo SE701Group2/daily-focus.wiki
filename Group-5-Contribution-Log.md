@@ -52,4 +52,4 @@
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Tessa Gush | <li>Set up logic and functionality of a reset button for the game. 
-|Harrison Jae Warahi | <li></li>
+|Harrison Jae Warahi | <li>Fixed visual plant implementation</li>
