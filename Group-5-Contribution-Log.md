@@ -19,3 +19,10 @@
 |Francis Lee| 
 |Tushar Thakur| 
 |Yuno Oh| 
+
+## To-Do List Team
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Ingemar Watt| <li>Added start time, start date, end time and end date functionality to the to-do list component</li><li>Updated testing of the to-do list</li> 
+|Jesse Zeng| <li>Updated wiki to match new changes</li>
