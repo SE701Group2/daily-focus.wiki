@@ -69,9 +69,16 @@ The aim of the "QuoteOfTheDayWidget" is to show the user entertaining/inspiratio
 
 The "QuoteOfTheDayWidget" utilizes the following APIs in order to get the quotes needed.
 
+- Kanye West: https://api.kanye.rest
+- Inspirational: https://type.fit/api/quotes</li>
+- Programming: http://quotes.stormconsultancy.co.uk/random.json</li>
+- Taylor Swift: https://api.taylor.rest/
+- Anime: https://animechan.vercel.app/api/random
+<br/>
 The "QuoteOfTheDayWidget" has three components; the first is the "SwitchCategory" component which allows the user to switch the category of the quote shown. The second component is the "QuoteContent" component which displays the quote and the author to the user. The third component is the "QuoteOfTheDay" component which holds the "SwitchCategory" component and the "QuoteContent" component together.
+<br/>
+<img src="https://images-ext-1.discordapp.net/external/XtqzeFFmrPxDVWhh5RirU9G6GgKhuAh4zy0Ug8dg56k/https/i.imgur.com/3acyVlt.png" width="200">
 
-<img src= help please
 
 #### ToDoList:
 The `ToDoList` component has two views: `UpcomingToDO` and `TodaysToDo`. The items that appear on each list depend on the date that was set for the todo item when it was created.
