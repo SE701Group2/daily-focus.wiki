@@ -116,6 +116,8 @@ If the user has a premium Spotify account, they can login through this widget an
 The News Widget will display 20 headlines in a scrollable window. The headlines can be filtered by topics such as sport, technology, business, health, or entertainment using a drop down selection. Headlines can also be filtered by either New Zealand, Australian, US news sources. Each headline is a link to the original article.
 News headlines are generated using the [News API](https://newsapi.org/)
 
+<img src="https://cdn.discordapp.com/attachments/826690685238247434/830743882160406568/unknown.png" width="300">
+
 ### Other Components: 
 
 #### DateTime
