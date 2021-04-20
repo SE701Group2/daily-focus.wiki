@@ -37,4 +37,4 @@
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Daniel Dowling| <li></li> 
-|Sarah Trenberth| <li>Refactored existing Weather Widget</li><li>Functionality to retrieve user's weather at their current location</li>
+|Sarah Trenberth| <li>Refactored existing Weather Widget</li><li>Functionality to retrieve user's weather at their current location</li><li>Added loading icon</li>
