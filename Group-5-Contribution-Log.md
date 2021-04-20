@@ -31,3 +31,10 @@
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Lucas Gao| <li>Adding form submission functionalities to Sign up page</li> <li>Fix login page to call API and store token correctly</li>  <li>Implementing a backend API for verifyToken</li>  <li>Adding private route and implementing AuthContext to use for private routes</li>  <li>Adding team members to the Github Repo and liaise with team 2 for repository access</li>
+
+## Weather Team
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Daniel Dowling| <li></li> 
+|Sarah Trenberth| <li>Refactored existing Weather Widget</li><li>Functionality to retrieve user's weather at their current location</li>
