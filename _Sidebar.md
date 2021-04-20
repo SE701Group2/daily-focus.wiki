@@ -8,7 +8,7 @@
 ## Team (Assignment 2)
 
 - [Team Details](https://github.com/SE701Group2/daily-focus/wiki/Group-5-Team-Details)
-- [Contributions Log](https://github.com/SE701Group2/daily-focus/wiki/Contributions-Log)
+- [Contributions Log](https://github.com/SE701Group2/daily-focus/wiki/Group-5-Contribution-Log)
 
 ## Contributing
 
