@@ -25,13 +25,13 @@
 
 | Name                  | UPI     | Github Username                                |
 | --------------------- | ------- | ---------------------------------------------- |
-| Kenny Tang            | ktan601 | [kennyt12237] (https://github.com/kennyt12237) |
-| Gurpreet Singh        | gsin387 | [gsin387] (https://github.com/gsin387)          |
+| Kenny Tang            | ktan601 | [kennyt12237](https://github.com/kennyt12237) |
+| Gurpreet Singh        | gsin387 | [gsin387](https://github.com/gsin387)          |
 
 
 ## Spotify Widget
 
 | Name                  | UPI     | Github Username                                |
 | --------------------- | ------- | ---------------------------------------------- |
-| Yuno Oh           | yoh717| [yuno99825] (https://github.com/yuno99825) |
-| Tushar Thakur        | ttha724| [gsin387] [thakurtushar02](https://github.com/thakurtushar02)          |
+| Yuno Oh           | yoh717| [yuno99825](https://github.com/yuno99825) |
+| Tushar Thakur        | ttha724| [thakurtushar02](https://github.com/thakurtushar02)          |
