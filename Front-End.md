@@ -112,6 +112,10 @@ If the user has a premium Spotify account, they can login through this widget an
 
 <img src="https://i.imgur.com/ECMWkg3.png" width="300">
 
+#### News Widget:
+The News Widget will display 20 headlines in a scrollable window. The headlines can be filtered by topics such as sport, technology, business, health, or entertainment using a drop down selection. Headlines can also be filtered by either New Zealand, Australian, US news sources. Each headline is a link to the original article.
+News headlines are generated using the News API (https://newsapi.org/)
+
 ### Other Components: 
 
 #### DateTime
