@@ -56,7 +56,7 @@
 | Tessa Gush          | tgus645| [TessaGush](https://github.com/TessaGush)  |
 |      | |  []()        |
 
-## Login/Signup
+## Signup and Login
 
 | Name                  | UPI     | Github Username                                |
 | --------------------- | ------- | ---------------------------------------------- |
