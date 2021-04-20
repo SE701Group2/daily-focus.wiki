@@ -98,7 +98,7 @@ The `Weather` component contains three parts: the current weather situation, 6-h
 #### Fact of the Day:
 When the component is added, the fact of the day will display today's fact. Additionally, there is a button to generate a random fact. This component uses the Fact API (Random Useless Fact: https://uselessfacts.jsph.pl/) to generate today's fact and random facts.
 
-<img src="https://imgur.com/kJ7hLBg.jpg" width="200">
+<img src="https://imgur.com/kJ7hLBg.jpg" width="500">
 
 ### Other Components: 
 
