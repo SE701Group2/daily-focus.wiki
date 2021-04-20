@@ -77,7 +77,7 @@ The "QuoteOfTheDayWidget" utilizes the following APIs in order to get the quotes
 <br/>
 The "QuoteOfTheDayWidget" has three components; the first is the "SwitchCategory" component which allows the user to switch the category of the quote shown. The second component is the "QuoteContent" component which displays the quote and the author to the user. The third component is the "QuoteOfTheDay" component which holds the "SwitchCategory" component and the "QuoteContent" component together.
 <br/>
-<img src="https://images-ext-1.discordapp.net/external/XtqzeFFmrPxDVWhh5RirU9G6GgKhuAh4zy0Ug8dg56k/https/i.imgur.com/3acyVlt.png" width="200">
+<img src="https://images-ext-1.discordapp.net/external/XtqzeFFmrPxDVWhh5RirU9G6GgKhuAh4zy0Ug8dg56k/https/i.imgur.com/3acyVlt.png" width="300">
 
 
 #### ToDoList:
@@ -85,7 +85,7 @@ The `ToDoList` component has two views: `UpcomingToDO` and `TodaysToDo`. The ite
 Todolist items are stored in local storage with the key `"todoList"`
 Accumulated Task Points for use in the plant game are stored in local storage with the key `"taskPoints"`. Task points increment when a to do list item is checked off, and decrement to a minimum of 0 when one is unchecked.
 
-<img src="https://i.imgur.com/hViwOyb.png" width="200">
+<img src="https://i.imgur.com/hViwOyb.png" width="300">
 
 #### PlantButton:
 On click, the `PlantButton` will open the `PlantTreesModal`. This modal contains a `ControlButton` (a watering can that can be clicked), a `Plant` (an image showing a different state of growth depending on the player's progress), and `UserFeedback` - a progress bar and a message to the user. On click of the watering can, a task point is spent and the progress will increment by 1.
