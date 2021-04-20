@@ -46,3 +46,10 @@
 |Jordy Evans | <li>Set up news API functionality </li><li>Unit testing of api functionality</li> <li>Other unit testing with team</li> 
 |.      | <li></li>
 |.      | <li></li>
+
+## Plant Game Team
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Tessa Gush | <li>Set up logic and functionality of a reset button for the game. 
+|Harrison Jae Warahi | <li></li>
