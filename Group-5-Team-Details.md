@@ -35,3 +35,5 @@
 | --------------------- | ------- | ---------------------------------------------- |
 | Yuno Oh           | yoh717| [yuno99825](https://github.com/yuno99825) |
 | Tushar Thakur        | ttha724| [thakurtushar02](https://github.com/thakurtushar02)          |
+| Francis Lee         | clee383| [M-Stable](https://github.com/M-Stable) |
+| Dong-Mei Lim        | dlim654| [dongmeilim](https://github.com/dongmeilim)          |
