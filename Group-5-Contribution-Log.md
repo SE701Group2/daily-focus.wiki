@@ -5,7 +5,9 @@
 |Daniel Kim| <li> Designed and built the "SelectCategory" component within the Quote of the Day Widget</li><li>Added functionality of being able to change categories for the quotes displayed</li><li>Added styling and author for the quote shown</li><li>Setup testing for Quote of the Day components</li> 
 |Max Gurr|
 
+## Fact of the Day Team
+*Note: This component was made using peer programming hence the contributions are the same.
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Kenny Tang| <li>Designed the Quote of the Day Widget</li><li>Added functionality to retrieve today's fact of the day on render<li>Added functionality to retrieve random fact</li><li>Setup testing for Fact of the Day component</li>
-|Gurpreet Singh|
+|Kenny Tang| <li>Designed the Quote of the Day Widget</li><li>Added functionality to retrieve today's fact of the day on render<li>Added functionality to retrieve random fact</li><li>Setup testing for Fact of the Day component</li><li>added styling for Fact of the Day component</li>
+|Gurpreet Singh| <li>Designed the Quote of the Day Widget</li><li>Added functionality to retrieve today's fact of the day on render<li>Added functionality to retrieve random fact</li><li>Setup testing for Fact of the Day component</li><li>added styling for Fact of the Day component</li>
