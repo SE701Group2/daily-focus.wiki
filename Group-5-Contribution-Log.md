@@ -55,3 +55,9 @@
 |--------------------------|----------------------------------------------------------|
 |Tessa Gush | <li>Set up logic and functionality of a reset button for the game. 
 |Harrison Jae Warahi | <li>Fixed visual plant implementation</li>
+
+## Other
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Sarah Trenberth | <li>Adjusted Timer widget to have reset functionality</li><li>Rearranged widgets on homepage</li>
