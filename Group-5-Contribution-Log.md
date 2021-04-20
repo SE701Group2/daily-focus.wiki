@@ -16,7 +16,7 @@
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Dong-Mei Lim| <li>Contributed to Spotify API user login</li><li>Store and manage access and refresh token to keep users logged in</li>
-|Francis Lee| 
+|Francis Lee| <li>Basic Spotify Login</li><li>Widget Design (Front End)</li><li>Basic playback functionality</li>
 |Tushar Thakur| 
 |Yuno Oh| 
 
