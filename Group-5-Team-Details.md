@@ -37,3 +37,13 @@
 | Tushar Thakur        | ttha724| [thakurtushar02](https://github.com/thakurtushar02)          |
 | Francis Lee         | clee383| [M-Stable](https://github.com/M-Stable) |
 | Dong-Mei Lim        | dlim654| [dongmeilim](https://github.com/dongmeilim)          |
+
+
+
+## News Widget
+
+| Name                  | UPI     | Github Username                                |
+| --------------------- | ------- | ---------------------------------------------- |
+| Jordy Evans          | jeva126| [jeva126](https://github.com/jeva126)  |
+|            ||          |
+|            ||          |
