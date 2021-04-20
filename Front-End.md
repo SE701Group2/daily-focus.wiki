@@ -87,13 +87,13 @@ Accumulated Task Points for use in the plant game are stored in local storage wi
 
 <img src="https://i.imgur.com/hViwOyb.png" width="200">
 
-#### PlantButton
+#### PlantButton:
 On click, the `PlantButton` will open the `PlantTreesModal`. This modal contains a `ControlButton` (a watering can that can be clicked), a `Plant` (an image showing a different state of growth depending on the player's progress), and `UserFeedback` - a progress bar and a message to the user. On click of the watering can, a task point is spent and the progress will increment by 1.
 Plant growing progress is stored in local storage with the key `"progress"`. Task points are decrement to a minimum of 0 when the watering can is clicked.
 
 <img src="https://imgur.com/cr1yKIo.jpg" width="50"> <img src="https://imgur.com/JWgAgYa.jpg" width="300">
 
-#### Timer
+#### Timer:
 On click of Start, the timer will start counting up. On click of Stop, the count will pause. One Reset, the timer will stop and reset to 0.
 
 <img src="https://imgur.com/ipXkSoH.jpg" width="300">
