@@ -18,7 +18,7 @@
 
 | Name                  | UPI     | Github Username                                |
 | --------------------- | ------- | ---------------------------------------------- |
-| Ingemar Watt          | -------| [IngemarWatt](https://github.com/IngemarWatt)  |
+| Ingemar Watt          | iwat053| [IngemarWatt](https://github.com/IngemarWatt)  |
 | Jesse Zeng            | jzen349| [jzen349](https://github.com/jzen349)          |
 
 ## Fact of the Day Widget
