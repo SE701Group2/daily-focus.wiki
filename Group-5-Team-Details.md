@@ -55,3 +55,11 @@
 | --------------------- | ------- | ---------------------------------------------- |
 | Tessa Gush          | tgus645| [TessaGush](https://github.com/TessaGush)  |
 |      | |  []()        |
+
+## Login/Signup
+
+| Name                  | UPI     | Github Username                                |
+| --------------------- | ------- | ---------------------------------------------- |
+| Lucas Gao          || [lucas2005gao](https://github.com/lucas2005gao)
+| Isaac Rebello     | ireb692| [ireb15](https://github.com/ireb15)         |
+| Max Gurr          | mgur707 | [Angstylemon](https://github.com/Angstylemon)       |
