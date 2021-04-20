@@ -36,5 +36,5 @@
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Daniel Dowling| <li>Refactored existing Weather Widget</li><li>Created unit and api endpoint tests for the widget</li><li>assisted with debugging the loading icon</li>
+|Daniel Dowling| <li>Refactored existing Weather Widget</li><li>Created unit and api endpoint tests for the widget</li><li>Assisted with debugging the loading icon</li><li>Integrated widget into the system</li>
 |Sarah Trenberth| <li>Refactored existing Weather Widget</li><li>Functionality to retrieve user's weather at their current location</li><li>Added loading icon</li><li>Assisted with testing</li>
