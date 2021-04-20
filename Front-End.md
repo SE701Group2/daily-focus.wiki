@@ -95,6 +95,7 @@ Plant growing progress is stored in local storage with the key `"progress"`. Tas
 
 #### Timer
 On click of Start, the timer will start counting up. On click of Stop, the count will pause. One Reset, the timer will stop and reset to 0.
+
 <img src="https://imgur.com/ipXkSoH.jpg" width="300">
 
 #### Weather:
