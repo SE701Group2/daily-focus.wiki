@@ -18,7 +18,7 @@
 
 | Name                  | UPI     | Github Username                                |
 | --------------------- | ------- | ---------------------------------------------- |
-| Ingemar Watt          | ddow731 | [IngemarWatt](https://github.com/IngemarWatt)  |
-| Jesse Zeng            | stre757 | [jzen349](https://github.com/jzen349)          |
+| Ingemar Watt          | -------| [IngemarWatt](https://github.com/IngemarWatt)  |
+| Jesse Zeng            | jzen349| [jzen349](https://github.com/jzen349)          |
 
 
