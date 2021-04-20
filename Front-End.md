@@ -78,7 +78,7 @@ The `ToDoList` component has two views: `UpcomingToDO` and `TodaysToDo`. The ite
 Todolist items are stored in local storage with the key `"todoList"`
 Accumulated Task Points for use in the plant game are stored in local storage with the key `"taskPoints"`. Task points increment when a to do list item is checked off, and decrement to a minimum of 0 when one is unchecked.
 
-<img src="https://imgur.com/oglqVZz.jpg" width="200">
+<img src="https://i.imgur.com/hViwOyb.png" width="200">
 
 #### PlantButton
 On click, the `PlantButton` will open the `PlantTreesModal`. This modal contains a `ControlButton` (a watering can that can be clicked), a `Plant` (an image showing a different state of growth depending on the player's progress), and `UserFeedback` - a progress bar and a message to the user. On click of the watering can, a task point is spent and the progress will increment by 1.
@@ -88,7 +88,7 @@ Plant growing progress is stored in local storage with the key `"progress"`. Tas
 
 #### Timer
 On click of Start, the timer will start counting up. On click of Stop, the count will pause. The current progress of the timer is stored in local state so it will reset on page refresh.  
-<img src="https://imgur.com/DfpnDZA.jpg" width="200">
+<img src="https://imgur.com/DfpnDZA.jpg" width="300">
 
 #### Weather:
 The `Weather` component contains three parts: the current weather situation, 6-hour weather forecast and 5-days weather forecast. It calls on an external Weather API (OpenWeatherMap: https://openweathermap.org/) to display the weather of the user's current location. If the user does not allow the website access to their location, then the weather widget will default to displaying the weather in Auckland, New Zealand.
