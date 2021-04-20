@@ -21,4 +21,11 @@
 | Ingemar Watt          | -------| [IngemarWatt](https://github.com/IngemarWatt)  |
 | Jesse Zeng            | jzen349| [jzen349](https://github.com/jzen349)          |
 
+## Fact of the Day Widget
+
+| Name                  | UPI     | Github Username                                |
+| --------------------- | ------- | ---------------------------------------------- |
+| Kenny Tang            | ktan601 | [kennyt12237] (https://github.com/kennyt12237) |
+| Gurpreet Singh        | gsin387 | [gsin387] (https://github.com/gsin387)          |
+
 
