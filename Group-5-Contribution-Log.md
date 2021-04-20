@@ -26,3 +26,8 @@
 |--------------------------|----------------------------------------------------------|
 |Ingemar Watt| <li>Added start time, start date, end time and end date functionality to the to-do list component</li><li>Updated testing of the to-do list</li> 
 |Jesse Zeng| <li>Updated wiki to match new changes</li>
+
+## Signup and Login Team
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Lucas Gao| <li>Adding form submission functionalities to Sign up page</li> <li>Fix login page to store cookie correctly</li>  <li>Implementing a backend API for verifyToken</li>  <li>Adding private route and implementing AuthContext to use for private routes</li>  <li>Adding team members to the Github Repo and liaise with team 2 for repository access</li>  <li>Helping other team members to authenticate with backend APIS and with git problems</li> 
