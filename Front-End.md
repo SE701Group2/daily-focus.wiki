@@ -135,4 +135,4 @@ The `SearchBar` component allows the user to perform a Google search. It is a Ma
 
 Selected widgets are stored in local storage with the key `"selectedWidgets"`  
 
-<img src="https://imgur.com/BfI06PK.jpg" width="100"> <img src="https://imgur.com/jmUnsGC.jpg" width="200">
+<img src="https://imgur.com/BfI06PK.jpg" width="100"> <img src="https://imgur.com/5DX2p4p.jpg" width="250">
