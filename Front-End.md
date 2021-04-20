@@ -107,6 +107,11 @@ When the component is added, the fact of the day will display today's fact. Addi
 
 <img src="https://imgur.com/kJ7hLBg.jpg" width="300">
 
+#### Spotify Player:
+This widget allows the user to play songs via Spotify. It uses the [Spotify Web API](https://developer.spotify.com/documentation/web-api/) to do this.
+
+<img src="https://imgur.com/kJ7hLBg.jpg" width="300">
+
 ### Other Components: 
 
 #### DateTime
