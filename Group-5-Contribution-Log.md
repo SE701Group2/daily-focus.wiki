@@ -46,7 +46,7 @@
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Jordy Evans | <li>Set up news API functionality </li><li>Unit testing of api functionality</li> <li>Other unit testing with team</li> 
-|.      | <li></li>
+|Xinyi Guo     | <li>News widget preview</li><li>Add news widget to the body</li>
 |.      | <li></li>
 
 ## Plant Game Team
